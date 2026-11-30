@@ -216,8 +216,11 @@ Turn off **Check once a day** under **Settings, Help and about** to stop the dai
 ## Future plans
 
 Drive Sync - Drive sync is currently working in alpha but is not currently in beta builds. It is currently read only. I am still polishing the implementation and also working on allowing write access as well. It will most likely release in beta 1.1
+
 Widgets - Widgets will build off current audio and video embedding support. I plan on expanding it to include 3d diagrams / graphs among others. Requests for this would be greatly appreciated. 
+
 Expanded Imports - Support for importing more formats
+
 Feature Requests - Implementation of user requested features
 
 ## Support Notevine
