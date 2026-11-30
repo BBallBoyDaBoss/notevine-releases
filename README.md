@@ -207,21 +207,22 @@ Turn off **Check once a day** under **Settings, Help and about** to stop the dai
 
 ## Questions
 
-**Is it free?** Yes. There is no account, no ad and no paywall in these builds.
+**Is it free?** Yes. During public beta the app will remain free, with no ads or account requirements. Notevine will move to a OTP pricing model once it moves out of public beta.
 
-**Will my notes survive an update?** Yes. Install over the old version and your notebooks and settings stay.
+**Will my notes survive an update?** Yes. Notes stay after updates and even after app deletion. 
 
-**Can I put it on a phone or a Chromebook?** It is made for Android tablets with a stylus. It has not been tested on phones or Chromebooks.
+**Is it Open Source?** No, Notevine is not currently open source. I do intend on open sourcing the core once it moves out of public beta. 
 
-**Is the source code available?** No. This repository holds releases and documentation only.
+## Future plans
 
-## What's next
-
-The public beta leads to a Play Store release. The [changelog](CHANGELOG.md) lists every build so far.
+Drive Sync - Drive sync is currently working in alpha but is not currently in beta builds. It is currently read only. I am still polishing the implementation and also working on allowing write access as well. It will most likely release in beta 1.1
+Widgets - Widgets will build off current audio and video embedding support. I plan on expanding it to include 3d diagrams / graphs among others. Requests for this would be greatly appreciated. 
+Expanded Imports - Support for importing more formats
+Feature Requests - Implementation of user requested features
 
 ## Support Notevine
 
-Notevine is a passion project of mine designed to be the best handwritten notes app Android has to offer. I am the only developer. Tips on [Ko-fi](https://ko-fi.com/notevine) help fund its development. Tips don't unlock anything, and you don't need to give one to use the app.
+Notevine is a passion project of mine designed to be the best handwritten notes app Android has to offer. I am its only developer. Tips on [Ko-fi](https://ko-fi.com/notevine) help fund its development. Tips don't unlock anything, and you don't need to give one to use the app.
 
 ## Privacy and support
 
