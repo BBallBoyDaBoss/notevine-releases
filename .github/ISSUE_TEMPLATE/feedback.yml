@@ -1,12 +1,16 @@
-name: Send feedback
-description: An idea, a wish, or something that feels awkward.
+name: Send feedback or an idea
+description: A feature you'd like, a wish, or something that feels awkward.
 labels: ["feedback"]
 body:
+  # Field ids version, android and device are filled in by the app's Send feedback button (Feedback.kt). Keep them.
+  - type: markdown
+    attributes:
+      value: Search the open issues first. If someone already asked for it, add a thumbs-up there instead.
   - type: textarea
     id: idea
     attributes:
-      label: Your feedback
-      description: What would make Notevine better for you?
+      label: Your idea or feedback
+      description: What would you like Notevine to do, and what would it help you with?
     validations:
       required: true
   - type: input

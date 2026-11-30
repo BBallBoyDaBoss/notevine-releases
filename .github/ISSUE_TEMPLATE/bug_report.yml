@@ -2,40 +2,58 @@ name: Report a bug
 description: Something doesn't work as it should.
 labels: ["bug"]
 body:
+  # Field ids version, android and device are filled in by the app's Report a bug button (Feedback.kt). Keep them.
   - type: markdown
     attributes:
-      value: Thanks for helping make Notevine better. Reports are public, so leave out anything private.
+      value: Reports are public, so leave out anything private. For a security problem, use the private report on the Security tab instead.
   - type: textarea
     id: what
     attributes:
       label: What happened?
-      description: What did you do, what did you expect, and what happened instead?
+      description: What you did, what you expected, and what happened instead.
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: Steps to repeat it
+      description: If it only happened once, describe the last thing you did before it.
       placeholder: |
         1. Open a notebook in Infinite view
         2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: data
+    attributes:
+      label: Did you lose any notes?
+      options:
+        - "No"
+        - "Yes, some writing or pages are missing"
+        - "I'm not sure"
+    validations:
+      required: true
   - type: input
     id: version
     attributes:
       label: Notevine version
-      description: Filled in when you open this form from the app (Settings, Report a bug).
+      description: Filled in when you open this form from the app (Settings, Help and about, Report a bug).
     validations:
       required: true
   - type: input
     id: android
     attributes:
       label: Android version
+    validations:
+      required: true
   - type: input
     id: device
     attributes:
       label: Tablet model
+    validations:
+      required: true
   - type: textarea
     id: diagnostics
     attributes:
       label: Diagnostics (optional)
-      description: In Notevine, open Settings, Save diagnostics report, then drag the file here. It holds no notebook content.
+      description: In Notevine, open Settings, Help and about, Save diagnostics report, then drag the file here. It holds no notebook content; read it before you attach it.

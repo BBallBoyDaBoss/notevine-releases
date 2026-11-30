@@ -1,5 +1,7 @@
 # Install, update and keep your notes safe
 
+For how to use each tool and feature, read the [Notevine Help guide](https://bballboydaboss.github.io/notevine-releases/). It is the same guide as in the app.
+
 ## Requirements
 
 - An Android tablet with Android 12 or newer. Notevine is made for tablets with a pen. It has not been tested on phones.
@@ -7,8 +9,8 @@
 
 ## Install
 
-1. Open the [latest release](https://github.com/BBallBoyDaBoss/notevine-releases/releases/latest) on your tablet.
-2. Download the `.apk` file under **Assets**.
+1. Open the [releases page](https://github.com/BBallBoyDaBoss/notevine-releases/releases) on your tablet.
+2. In the newest release, download the `.apk` file under **Assets**.
 3. Open the file. If Android asks, allow your browser to install apps, then tap **Install**.
 
 To check the file before you install it, compare its SHA-256 checksum with the one in the release notes or in `releases.json`.
@@ -27,7 +29,7 @@ You can also install a newer `.apk` from the releases page over the old one. Nev
 
 Use at least one of these.
 
-- **A folder on the tablet.** In **Settings, Library and files, Storage location and backup**, choose a folder. Notevine saves a `.noteful` copy of each notebook there after you edit it. Copy that folder to a computer or a USB drive from time to time.
+- **A folder on the tablet.** In **Settings, Library and files, Notebook storage**, choose a folder. Notevine saves a `.noteful` copy of each notebook there after you edit it. Copy that folder to a computer or a USB drive from time to time.
 - **Export.** From a notebook's menu, export it as a Notevine file (`.noteful`, complete and editable) or as a PDF (for sharing).
 
 ## Move to a new tablet

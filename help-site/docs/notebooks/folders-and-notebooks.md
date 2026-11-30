@@ -1,0 +1,45 @@
+---
+title: "Folders and notebooks"
+description: "Folders group your notebooks, and you can move, rename or recolor them. Use them to keep school, work and personal notes apart."
+---
+[Help](../index.md) &gt; Notebooks & Folders
+{ .nv-crumbs }
+
+# Folders and notebooks
+
+Folders group your notebooks, and you can move, rename or recolor them. Use them to keep school, work and personal notes apart.
+{ .nv-summary }
+
+## Make a folder
+
+1. In the library, tap the new button and choose New folder.
+2. Type a name and confirm.
+
+## Move a notebook
+
+1. Tap Select items and pick one notebook or several.
+2. Choose Move, then pick the destination folder.
+
+## Rename a notebook
+
+1. Open the notebook's menu.
+2. Choose Rename, type the new name and confirm.
+
+## Folder looks
+
+You can set a color or an emoji for a folder. Open the folder's menu and choose Customize folder.
+
+## Limits
+
+- Moving a notebook moves its whole file.
+- To change how the list looks, see [sort and view options](../notebooks/sort-and-views.md).
+
+## Related topics
+
+<div class="nv-related" markdown>
+
+- [Make your first notebook](../getting-started/first-notebook.md)
+- [Bin: delete and restore](../notebooks/bin-and-restore.md)
+- [Sort and view your library](../notebooks/sort-and-views.md)
+
+</div>

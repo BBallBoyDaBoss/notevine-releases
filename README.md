@@ -4,15 +4,17 @@
 
 # Notevine
 
-**Handwriting notes for Android tablets. Pages when you want order, one infinite canvas when you want room.**
+**A handwritten notes app for Android tablets, with pages and an infinite canvas.**
 
-> **Alpha test builds.** Notevine is still in testing, so expect rough edges. The public beta starts with beta 0.1.0.
+> **Pre-release software.** Notevine is in public beta, so expect rough edges. Keep copies of notes you can't lose. Notevine is provided as is, without warranty of any kind.
 
-<a href="https://github.com/BBallBoyDaBoss/notevine-releases/releases/latest"><b>Download the latest APK</b></a>
+<a href="https://github.com/BBallBoyDaBoss/notevine-releases/releases"><b>Download Notevine</b></a>
 <br>
-<sub>Android 12 or newer, 64-bit ARM tablet, about 25 MB</sub>
+<sub>Android 12 or newer, 64-bit ARM tablet, about 26 MB</sub>
+<br>
+<a href="https://bballboydaboss.github.io/notevine-releases/">Help guide</a> &nbsp;&nbsp; <a href="https://github.com/BBallBoyDaBoss/notevine-releases/issues/new/choose">Report a bug or send an idea</a>
 
-[![Latest release](https://img.shields.io/github/v/release/BBallBoyDaBoss/notevine-releases?include_prereleases&label=latest&color=0166FE)](https://github.com/BBallBoyDaBoss/notevine-releases/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/BBallBoyDaBoss/notevine-releases?include_prereleases&label=latest&color=0166FE)](https://github.com/BBallBoyDaBoss/notevine-releases/releases)
 ![Android 12+](https://img.shields.io/badge/Android-12%2B-0166FE)
 ![Tablets, stylus first](https://img.shields.io/badge/tablets-stylus%20first-0166FE)
 ![No account, no ads](https://img.shields.io/badge/no%20account-no%20ads-0166FE)
@@ -23,17 +25,17 @@
 
 </div>
 
-## Write by hand, organize like a notebook
+## Notebooks
 
 <table>
 <tr>
 <td width="42%" valign="top">
 
-### Pages and an infinite canvas
+### Pages and infinite canvas
 
-Work on separate pages, or lay the same pages out on one canvas and zoom between them. Both views show the same notebook, so you can switch at any time.
+Each notebook has two views of the same content: separate pages, or all pages laid out on one zoomable canvas. Switch between them at any time.
 
-Group pages into sections on the canvas, then link a page, a section or a notebook from anywhere in your notes.
+Links can point to a page, a section or another notebook.
 
 </td>
 <td width="58%">
@@ -50,18 +52,18 @@ Group pages into sections on the canvas, then link a page, a section or a notebo
 </td>
 <td width="42%" valign="top">
 
-### Pens and brushes that react to your hand
+### Brush library
 
-Choose from a brush library. Size, opacity and color come first; tabs hold deeper settings such as pressure, taper, flow and grain. Add a highlighter, an eraser, a ruler, shapes, tables, sticky notes and pictures.
+Pens, pencils, markers, paint and calligraphy brushes, grouped by category. Each brush has size, opacity and color up front, and settings tabs for pressure, taper, flow, grain and more. Other tools include a highlighter, eraser, ruler, shapes, tables, sticky notes and images.
 
 </td>
 </tr>
 <tr>
 <td width="42%" valign="top">
 
-### Layers for busy pages
+### Sections and layers
 
-Stack your writing in ink layers. Hide, lock or fade a layer, reorder it, or move a lasso selection onto its own layer.
+Sections group pages on the canvas under a name. Layers separate writing on a page: hide, lock, fade or reorder a layer, or move a lasso selection onto its own layer.
 
 </td>
 <td width="58%">
@@ -78,18 +80,18 @@ Stack your writing in ink layers. Hide, lock or fade a layer, reorder it, or mov
 </td>
 <td width="42%" valign="top">
 
-### Clusters for whole courses
+### Clusters
 
-Lay pages out in named, coloured clusters, so a whole course fits on one canvas.
+Arrange a notebook's pages into named, colored groups on the canvas, for example one cluster per unit of a course.
 
 </td>
 </tr>
 <tr>
 <td width="42%" valign="top">
 
-### A library that keeps up
+### Library
 
-Find notebooks in Library, Recent and Favorites. Favorites gathers the pages you star from every notebook. Tap the storage size to see what each folder and notebook uses.
+Folders and notebooks, with Recent, Favorites and Bin tabs. Favorites collects starred pages from every notebook. The storage size shows how much space each folder and notebook uses.
 
 </td>
 <td width="58%">
@@ -100,11 +102,11 @@ Find notebooks in Library, Recent and Favorites. Favorites gathers the pages you
 </tr>
 </table>
 
-## Record a lecture and replay your writing
+## Audio recording with linked notes
 
-Turn on **Link to notes** while you record audio. Notevine remembers when you wrote each stroke, text box and shape. Play the recording and your writing traces in as you made it. Tap any linked line to hear what was said at that moment.
+With **Link to notes** on, a recording stores when each stroke, text box and shape was written. During playback the writing appears in the order it was made. Tap a linked line to play the audio from that moment.
 
-## Math tools in the notebook
+## Math tools
 
 <table>
 <tr>
@@ -112,9 +114,9 @@ Turn on **Link to notes** while you record audio. Notevine remembers when you wr
 
 <img src="docs/images/calculator.webp" alt="Calculator panel open over a notebook">
 
-### Calculator and graphs
+### Calculator and graphing
 
-A calculator floats over your notebook, so you can keep writing. It handles exact fractions, algebra, calculus and unit conversion, and keeps a history. Graph several functions, trace points on them, and add the result to your page.
+A floating calculator with exact fractions, algebra, calculus, unit conversion and a history. Graph several functions, trace points, and insert the graph into the page.
 
 </td>
 <td width="50%" valign="top">
@@ -123,19 +125,19 @@ A calculator floats over your notebook, so you can keep writing. It handles exac
 
 ### Equation and symbol libraries
 
-Place equations and figures from built-in libraries, or save your own drawings as symbols and reuse them. Placed equations stay editable text and lines, not pictures.
+Built-in libraries of equations and figures, plus your own saved drawings as reusable symbols. Placed equations stay editable, not images.
 
 </td>
 </tr>
 </table>
 
-## AI assistants in the sidebar
+## AI assistant sidebar
 
 The sidebar has tabs for ChatGPT, Claude and Gemini. Each tab opens that provider's own website, and you sign in with your own account. Notevine has no API keys.
 
 A picture leaves the tablet only when you tap Attach, or Use when the provider asks for a file. You still press send on the provider's site. Dragging a file from Files onto the sidebar sends that file at once. Turn the tabs on under **Settings, Tools, AI assistants in the sidebar**.
 
-## Bring your notes with you
+## Import and integrations
 
 <table>
 <tr>
@@ -143,7 +145,7 @@ A picture leaves the tablet only when you tap Attach, or Use when the provider a
 
 ### Import from other apps
 
-Move notebooks in from Goodnotes, Notability, Notewise, Samsung Notes and OneNote. Choose a backup or a folder. Nothing is copied until you confirm.
+Imports notebooks from Goodnotes, Notability, Notewise, Samsung Notes and OneNote, from a backup or a folder. Nothing is copied until you confirm.
 
 </td>
 <td width="58%">
@@ -155,9 +157,9 @@ Move notebooks in from Goodnotes, Notability, Notewise, Samsung Notes and OneNot
 <tr>
 <td width="42%" valign="top">
 
-### Canvas LMS courses
+### Canvas LMS
 
-Link a folder or notebook to a Canvas course, then open the course from there. Notevine submits nothing for you.
+Link a folder or notebook to a Canvas course to see its upcoming work and announcements from there. Notevine never submits anything on its own.
 
 </td>
 <td width="58%">
@@ -170,7 +172,7 @@ Link a folder or notebook to a Canvas course, then open the course from there. N
 
 ## Install
 
-1. Open the [latest release](https://github.com/BBallBoyDaBoss/notevine-releases/releases/latest) on your tablet and tap the `.apk` file under **Assets**.
+1. Open the [releases page](https://github.com/BBallBoyDaBoss/notevine-releases/releases) on your tablet. In the newest release, tap the `.apk` file under **Assets**.
 2. If Android blocks the install, tap **Settings** and turn on **Allow from this source**.
 3. Go back, then tap **Install**.
 4. Open Notevine and follow the four setup screens.
@@ -215,7 +217,7 @@ Turn off **Check once a day** under **Settings, Help and about** to stop the dai
 
 ## What's next
 
-The alpha builds lead to a public beta, then a Play Store release. The [changelog](CHANGELOG.md) lists every build so far.
+The public beta leads to a Play Store release. The [changelog](CHANGELOG.md) lists every build so far.
 
 ## Support Notevine
 
@@ -223,11 +225,11 @@ Notevine is a passion project of mine designed to be the best handwritten notes 
 
 ## Privacy and support
 
-Notevine has no account, no ads and no analytics. Read the [privacy policy](PRIVACY.md) for what leaves the tablet and when. For installing, backups and moving to a new tablet, read the [support guide](SUPPORT.md).
+Notevine has no account, no ads and no analytics. Read the [privacy policy](PRIVACY.md) for what leaves the tablet and when. For installing, backups and moving to a new tablet, read the [support guide](SUPPORT.md). For how to use each tool, read the [help guide](https://bballboydaboss.github.io/notevine-releases/).
 
 ## Feedback
 
-To report a bug or send an idea, open an [issue](https://github.com/BBallBoyDaBoss/notevine-releases/issues). Reports are public, so leave out private information. To report a security problem privately, read [SECURITY.md](SECURITY.md).
+To report a bug or send an idea, use **Report a bug** or **Send feedback** in the app's **Settings, Help and about**, or [open an issue](https://github.com/BBallBoyDaBoss/notevine-releases/issues/new/choose). The app fills in your version and tablet for you. Reports are public, so leave out private information. To report a security problem privately, read [SECURITY.md](SECURITY.md). [CONTRIBUTING.md](CONTRIBUTING.md) explains how reports are handled.
 
 ## License
 
