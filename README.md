@@ -102,9 +102,40 @@ Folders and notebooks, with Recent, Favorites and Bin tabs. Favorites collects s
 </tr>
 </table>
 
-## Audio recording with linked notes
+## Audio and video
+
+<table>
+<tr>
+<td width="42%" valign="top">
+
+### Audio recording with linked notes
+
+Record audio or add an audio file, and it sits on the page as a card with play, pause and a waveform. Recordings are kept in an audio library you can reuse across notebooks.
 
 With **Link to notes** on, a recording stores when each stroke, text box and shape was written. During playback the writing appears in the order it was made. Tap a linked line to play the audio from that moment.
+
+</td>
+<td width="58%">
+
+<img src="docs/images/audio.webp" alt="An audio card named Photosynthesis lecture playing beside a handwritten Photosynthesis page on the infinite canvas">
+
+</td>
+</tr>
+<tr>
+<td width="58%">
+
+<img src="docs/images/video.webp" alt="A NASA video about photosynthesis embedded on the infinite canvas next to a page of notes">
+
+</td>
+<td width="42%" valign="top">
+
+### Video embedding
+
+Add a video file from the tablet, or paste a link from YouTube, Vimeo, Dailymotion, Loom, Streamable or TED. The video plays inside the notebook, on a page or on the canvas, so it stays next to the notes it belongs with.
+
+</td>
+</tr>
+</table>
 
 ## Math tools
 
@@ -136,6 +167,8 @@ Built-in libraries of equations and figures, plus your own saved drawings as reu
 The sidebar has tabs for ChatGPT, Claude and Gemini. Each tab opens that provider's own website, and you sign in with your own account. Notevine has no API keys.
 
 A picture leaves the tablet only when you tap Attach, or Use when the provider asks for a file. You still press send on the provider's site. Dragging a file from Files onto the sidebar sends that file at once. Turn the tabs on under **Settings, Tools, AI assistants in the sidebar**.
+
+<img src="docs/images/ai-sidebar.webp" alt="The ChatGPT tab open in the sidebar beside a handwritten page, with the page ready to attach" width="70%">
 
 ## Import and integrations
 
