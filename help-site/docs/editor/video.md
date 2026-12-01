@@ -45,6 +45,8 @@ On the page, the video starts at the left handle and pauses at the right handle.
 
 ## Play a video
 
+![A video card on the infinite canvas next to a page of notes, with the play button in the middle.](../help-img/video-card.webp)
+
 Tap a video to play it on the page. Tap it again to pause.
 
 Tap with your finger to play. With a pen, press the video to select it, then tap Play in the selection menu.

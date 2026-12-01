@@ -69,6 +69,8 @@ On the Document layers tab, tap the plus to open the Pages panel beside the laye
 
 ## Arrange as clusters
 
+![Biology 101 arranged as clusters.](../help-img/canvas-clusters.webp)
+
 Notebooks keep their layers when you open them. In infinite canvas view, Notevine asks once per notebook whether to arrange document layers as clusters. You can also open Canvas and arrange from the notebook menu (the three dots) to arrange pages and sections or turn on Arrange canvas.
 
 ## Undo and hidden content

@@ -59,6 +59,8 @@ Recordings are files you can find outside Notevine. If you chose a folder for No
 
 ## Play and seek
 
+![An audio card named Photosynthesis lecture playing on the infinite canvas beside a page of notes.](../../help-img/audio-card.webp)
+
 Tap the play button on the audio to play it. Tap again to pause. Tap anywhere else on the audio to select it.
 
 Press the audio card with the pen to select it. Use Play in the selection menu to listen. Drag the pen on the waveform to seek.

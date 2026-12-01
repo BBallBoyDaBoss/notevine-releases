@@ -33,9 +33,9 @@
 
 ### Pages and infinite canvas
 
-Each notebook has two views of the same content: separate pages, or all pages laid out on one zoomable canvas. Switch between them at any time.
+Each notebook has two views. Pages view shows one page at a time. Infinite view lays every page out on one canvas that you can zoom and pan, with room to write around the pages. Both views show the same notes, and you can switch at any time.
 
-Links can point to a page, a section or another notebook.
+Links can open a page, a section or another notebook.
 
 </td>
 <td width="58%">
@@ -54,7 +54,7 @@ Links can point to a page, a section or another notebook.
 
 ### Brush library
 
-Pens, pencils, markers, paint and calligraphy brushes, grouped by category. Each brush has size, opacity and color up front, and settings tabs for pressure, taper, flow, grain and more. Other tools include a highlighter, eraser, ruler, shapes, tables, sticky notes and images.
+The brush library has pens, pencils, markers, paint and calligraphy brushes, sorted into categories. Size, opacity and color sit at the top of each brush's settings, and tabs below them hold pressure, taper, flow, grain and more. The toolbar also has a highlighter, an eraser, a ruler, shapes, tables, sticky notes and images.
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Pens, pencils, markers, paint and calligraphy brushes, grouped by category. Each
 
 ### Sections and layers
 
-Sections group pages on the canvas under a name. Layers separate writing on a page: hide, lock, fade or reorder a layer, or move a lasso selection onto its own layer.
+A section is a named group of pages on the canvas. Layers keep parts of your writing apart. You can hide, lock, fade or reorder a layer, and move a lasso selection to a layer of its own.
 
 </td>
 <td width="58%">
@@ -82,7 +82,7 @@ Sections group pages on the canvas under a name. Layers separate writing on a pa
 
 ### Clusters
 
-Arrange a notebook's pages into named, colored groups on the canvas, for example one cluster per unit of a course.
+Clusters lays a notebook out on the infinite canvas by section. Each section becomes a row of pages, with the first section in the middle and the others around it. Run it from **Canvas and arrange** in the notebook menu.
 
 </td>
 </tr>
@@ -91,7 +91,7 @@ Arrange a notebook's pages into named, colored groups on the canvas, for example
 
 ### Library
 
-Folders and notebooks, with Recent, Favorites and Bin tabs. Favorites collects starred pages from every notebook. The storage size shows how much space each folder and notebook uses.
+The home screen shows your folders and notebooks, with Recent, Favorites and Bin tabs. Favorites collects the pages you starred in any notebook. Tap the storage size to see how much space each folder and notebook uses.
 
 </td>
 <td width="58%">
@@ -110,7 +110,7 @@ Folders and notebooks, with Recent, Favorites and Bin tabs. Favorites collects s
 
 ### Audio recording with linked notes
 
-Record audio or add an audio file, and it sits on the page as a card with play, pause and a waveform. Recordings are kept in an audio library you can reuse across notebooks.
+Record audio in a notebook, or add an audio file. It appears on the page as a card with a play button and a waveform. Recordings are also saved to the audio library, so you can add them to other notebooks.
 
 With **Link to notes** on, a recording stores when each stroke, text box and shape was written. During playback the writing appears in the order it was made. Tap a linked line to play the audio from that moment.
 
@@ -131,7 +131,7 @@ With **Link to notes** on, a recording stores when each stroke, text box and sha
 
 ### Video embedding
 
-Add a video file from the tablet, or paste a link from YouTube, Vimeo, Dailymotion, Loom, Streamable or TED. The video plays inside the notebook, on a page or on the canvas, so it stays next to the notes it belongs with.
+Add a video file from the tablet, or paste a link from YouTube, Vimeo, Dailymotion, Loom, Streamable or TED. The video plays where you put it, on a page or on the canvas. You can trim it, move it to a floating player or play it full screen.
 
 </td>
 </tr>
@@ -147,7 +147,7 @@ Add a video file from the tablet, or paste a link from YouTube, Vimeo, Dailymoti
 
 ### Calculator and graphing
 
-A floating calculator with exact fractions, algebra, calculus, unit conversion and a history. Graph several functions, trace points, and insert the graph into the page.
+The calculator floats over the notebook. It works with exact fractions, algebra, calculus and unit conversion, and keeps a history. You can graph several functions, trace points on them and insert the graph into the page.
 
 </td>
 <td width="50%" valign="top">
@@ -156,7 +156,7 @@ A floating calculator with exact fractions, algebra, calculus, unit conversion a
 
 ### Equation and symbol libraries
 
-Built-in libraries of equations and figures, plus your own saved drawings as reusable symbols. Placed equations stay editable, not images.
+Insert equations and figures from the built-in libraries, or save your own drawings as symbols to reuse. An inserted equation stays editable instead of turning into an image.
 
 </td>
 </tr>
@@ -164,11 +164,13 @@ Built-in libraries of equations and figures, plus your own saved drawings as reu
 
 ## AI assistant sidebar
 
-The sidebar has tabs for ChatGPT, Claude and Gemini. Each tab opens that provider's own website, and you sign in with your own account. Notevine has no API keys.
+The sidebar has tabs for ChatGPT, Claude and Gemini. Each tab opens that service's own website, and you sign in with your own account. Notevine doesn't use API keys.
 
-A picture leaves the tablet only when you tap Attach, or Use when the provider asks for a file. You still press send on the provider's site. Dragging a file from Files onto the sidebar sends that file at once. Turn the tabs on under **Settings, Tools, AI assistants in the sidebar**.
+A picture leaves the tablet only when you tap Attach, or Use when the service asks for a file. You still press send on the service's site. Dragging a file from Files onto the sidebar sends that file at once. Turn the tabs on under **Settings, Tools, AI assistants in the sidebar**.
 
+<p align="center">
 <img src="docs/images/ai-sidebar.webp" alt="The ChatGPT tab open in the sidebar beside a handwritten page, with the page ready to attach" width="70%">
+</p>
 
 ## Import and integrations
 
@@ -178,7 +180,7 @@ A picture leaves the tablet only when you tap Attach, or Use when the provider a
 
 ### Import from other apps
 
-Imports notebooks from Goodnotes, Notability, Notewise, Samsung Notes and OneNote, from a backup or a folder. Nothing is copied until you confirm.
+Bring in notebooks from Goodnotes, Notability, Notewise, Samsung Notes and OneNote, from a backup or a folder. Nothing is copied until you confirm.
 
 </td>
 <td width="58%">
@@ -192,7 +194,7 @@ Imports notebooks from Goodnotes, Notability, Notewise, Samsung Notes and OneNot
 
 ### Canvas LMS
 
-Link a folder or notebook to a Canvas course to see its upcoming work and announcements from there. Notevine never submits anything on its own.
+Link a folder or notebook to a Canvas course to see the course's upcoming work and announcements next to your notes. Notevine never submits anything for you.
 
 </td>
 <td width="58%">
