@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 0.1.0 rev 9
+
+- Update checks, support links, and feedback forms use the new Notevine GitHub organization.
+- Help has refreshed screenshots for notebook views, layers, brushes, Audio Recall, and more.
+
 ## Beta 0.1.0
 
 This is the first public beta of Notevine, a handwriting app for Android tablets. Your notebooks stay on your tablet, and you don't need an account.

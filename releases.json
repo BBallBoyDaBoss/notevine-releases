@@ -3,6 +3,27 @@
   "releasesPage": "https://github.com/notevine/notevine-releases/releases",
   "releases": [
     {
+      "versionCode": 370,
+      "versionName": "beta 0.1.0 rev 9",
+      "date": "2026-12-04",
+      "title": "Notevine has a new GitHub home",
+      "improved": [
+        "Update checks, support links, and feedback forms use the new Notevine GitHub organization.",
+        "Help has refreshed screenshots for notebook views, layers, brushes, Audio Recall, and more."
+      ],
+      "packageName": "app.notevine",
+      "minSdk": 31,
+      "notesUrl": "https://github.com/notevine/notevine-releases/releases/tag/v0.1.0-rev9",
+      "apk": {
+        "url": "https://github.com/notevine/notevine-releases/releases/download/v0.1.0-rev9/Notevine-0.1.0-rev9.apk",
+        "sha256": "9016c552356e5a10fd97e81574b07b2e84335a4de06d8a54d593a0dfd551e13d",
+        "size": 26423765,
+        "abis": [
+          "arm64-v8a"
+        ]
+      }
+    },
+    {
       "versionCode": 369,
       "versionName": "beta 0.1.0",
       "date": "2026-12-04",
