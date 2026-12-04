@@ -217,6 +217,10 @@ Notevine builds from alpha 0.9.0 on are signed with the same release key. To che
 a0cbebc47ea3ff2b90efaba801d6a2cb7ee10f1865f8b6cf67be1ed8d14ef1c2
 ```
 
+## Help guide
+
+[Open the Notevine Help site](https://bballboydaboss.github.io/notevine-releases/) for guides on getting started, writing and organizing notes, importing notebooks, and exporting your work.
+
 ## Updates
 
 Notevine checks for a new version once a day. When one is out, a card shows what changed. Tap **Download now**, then **Install**.
@@ -257,7 +261,7 @@ Notevine is a passion project of mine designed to be the best handwritten notes 
 
 ## Privacy and support
 
-Notevine has no account, no ads and no analytics. Read the [privacy policy](PRIVACY.md) for what leaves the tablet and when. For installing, backups and moving to a new tablet, read the [support guide](SUPPORT.md). For how to use each tool, read the [help guide](https://bballboydaboss.github.io/notevine-releases/).
+Notevine has no account, no ads and no analytics. Read the [privacy policy](PRIVACY.md) for what leaves the tablet and when. For installing, backups and moving to a new tablet, read the [support guide](SUPPORT.md).
 
 ## Feedback
 
