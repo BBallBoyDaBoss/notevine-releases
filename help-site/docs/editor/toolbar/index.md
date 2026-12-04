@@ -17,7 +17,7 @@ Undo and Redo stay in the toolbar. The other buttons depend on your toolbar setu
 Add page sits next to Home. Search sits left of Save and opens below the toolbar. In a narrow window, the main tools move below the corner controls.
 ![The toolbar row with Undo at callout 1, the tool buttons at 2 and Configure toolbar at 3.](../../help-img/toolbar.webp)
 
-1. Undo and Redo stay at the start of the toolbar.
+1. Undo and Redo stay at the start of the toolbar. Hold either one to step quickly through your changes.
 2. Tap a tool to use it. Its guide appears under this article.
 3. Configure toolbar opens the setup for which buttons show.
 

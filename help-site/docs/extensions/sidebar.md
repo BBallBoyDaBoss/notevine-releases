@@ -10,7 +10,7 @@ description: "The notebook sidebar shows notebook information and the ChatGPT, C
 The notebook sidebar shows notebook information and the ChatGPT, Claude and Gemini tabs. You choose when a picture leaves the tablet.
 { .nv-summary }
 
-![The notebook sidebar open beside the first sample page.](../help-img/sidebar.webp)
+![The notebook sidebar open beside the notebook, on the Info tab.](../help-img/sidebar.webp)
 
 ## Open and use it
 

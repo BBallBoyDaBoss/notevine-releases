@@ -25,7 +25,7 @@ Choose one of these destinations:
 - A web address. Type or paste it, then tap Link.
 - A link you copied. Choose Paste copied link.
 
-To copy a link to a page, open the page menu and tap Copy link.
+To copy a link to a page, open the page menu, tap More, and tap Copy link.
 
 ## Follow a link
 

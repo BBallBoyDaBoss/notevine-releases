@@ -232,6 +232,10 @@ To check yourself, open **Settings, Help and about** and tap **Check now**. Note
 
 Install over the old version. Do not uninstall first, because uninstalling deletes Notevine's private storage.
 
+### Coming from an alpha build
+
+The beta is a new app, so it installs next to the alpha instead of replacing it. To bring your notebooks over, open each one in the alpha and choose **Export, Notevine file**. Then import those files in the beta. Once everything is in the beta, you can uninstall the alpha.
+
 Turn off **Check once a day** under **Settings, Help and about** to stop the daily check. The app reads [releases.json](https://raw.githubusercontent.com/BBallBoyDaBoss/notevine-releases/main/releases.json) from this repository to find new versions.
 
 ## Requirements

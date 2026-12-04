@@ -24,7 +24,7 @@ A notebook holds your pages. You make one from the library, then start writing o
 
 ## Add pages
 
-Tap **Add page** in the toolbar. Under **Position of new and imported pages**, choose **After current page** or **Before current page**. In Pages view, the current pages are the pages fully on screen. In Infinite view, the current page is the one that fills most of the screen. You can also switch to an [infinite canvas](../editor/pages-vs-canvas.md), which is one large surface instead of separate pages.
+Tap **Add page** in the toolbar. Under **Position**, choose **After current** or **Before current**. In Pages view, the current pages are the pages fully on screen. In Infinite view, the current page is the one that fills most of the screen. You can also switch to an [infinite canvas](../editor/pages-vs-canvas.md), which is one large surface instead of separate pages.
 
 ## Find it later
 

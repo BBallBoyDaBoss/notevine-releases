@@ -14,7 +14,7 @@ Choose a topic on the left, or search above. The same guide is in the app under 
 <div class="nv-topics" markdown>
 
 - [Welcome to Notevine](getting-started/welcome.md)<br>Notevine is an app for writing and drawing by hand on a tablet. It works offline, and your notes stay in files you control.
-- [Where your notes are stored](getting-started/storage.md)<br>Notevine keeps your notebooks on this tablet. Choose a folder too, and it saves a portable copy of each notebook there.
+- [Where your notes are stored](getting-started/storage.md)<br>Notevine keeps your notebooks on this tablet and saves a portable copy of each one in the folder you choose.
 - [Make your first notebook](getting-started/first-notebook.md)<br>A notebook holds your pages. You make one from the library, then start writing on the first page.
 - [Guided tours](getting-started/tours.md)<br>Short tours that show a tool and then ask you to try it in your own notebook. Each takes about a minute.
 - [Updates, what's new and feedback](getting-started/updates.md)<br>See what changed in each version, install updates, and report bugs or send ideas.

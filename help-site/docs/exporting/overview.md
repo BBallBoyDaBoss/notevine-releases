@@ -16,17 +16,17 @@ Export saves a notebook as a PDF, an image or a Notevine file. You can export th
 2. Choose Pages or Infinite. The Pages tab shows page previews and a page range. The Infinite tab shows a preview of the whole canvas, above its area options.
 3. Choose a format: PDF, PNG, WebP or Notevine. Adjust the options. Then export.
 
-![The export dialog Pages tab, with the Pages tab at callout 1, the page previews at 2 and the format choices at 3.](../help-img/export-pages-tab.webp)
+![The export dialog Pages tab, with the Pages tab at callout 1, the page previews at 2 and the page range field at 3.](../help-img/export-pages-tab.webp)
 
 ## Formats
 
 - PDF keeps pages as sheets, with ink and shapes as vectors where supported. It is best for printing and sharing.
-- PNG and WebP save pictures. Choose a high quality setting for sharper pictures.
+- PNG and WebP save pictures. Choose High under Quality for sharper pictures.
 - Notevine saves an editable copy of the whole notebook. Undo history is not included.
 
 ## Picture PDF
 
-Picture PDF for large canvases is off by default. It appears when you choose PDF. Turn it on for a very large export. Notevine builds one tile at a time and saves each one as a picture. All content, including ink, becomes pictures. Original text and links are not kept. For an Infinite export, you can also add an arrangement overview page with the tile positions.
+Picture PDF for large canvases is off by default. It sits under More options when you choose PDF. Turn it on for a very large export. Notevine builds one tile at a time and saves each one as a picture. All content, including ink, becomes pictures. Original text and links are not kept. For an Infinite export, you can also add an arrangement overview page with the tile positions.
 
 ## Choose the area
 
@@ -42,7 +42,7 @@ Picture PDF for large canvases is off by default. It appears when you choose PDF
 
 Entire canvas and Section exports leave a blank margin around the content. The margin is 4 percent of the longer side. It is never less than 24 points on each side.
 
-When Export opens from Pages view, it selects the section that holds your current page. That section runs from its bookmark up to the next bookmark. The preview strip starts at that section. Other pages stay available but are not selected. Without bookmarks, every page starts selected.
+From Pages view, Export selects your current bookmark section, and starts the preview strip there. Other pages stay available. Without bookmarks, every page starts selected.
 
 Hidden layers and hidden sections are left out. Locked content that is visible is included.
 

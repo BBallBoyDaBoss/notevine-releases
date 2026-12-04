@@ -12,10 +12,10 @@ You can hide the toolbar buttons you never use and change their order. Undo and 
 
 ## Show or hide a button
 
-1. Open Settings and choose Toolbar buttons.
-2. In the Tools tab, turn a button off to hide it, or on to show it.
+1. Open Settings and open Toolbar buttons in General.
+2. Turn a button off to hide it, or on to show it.
 
-![Toolbar configuration panel with a checkbox and drag handle for each tool.](../help-img/toolbar-configuration.webp)
+![Toolbar buttons list in Settings, with a checkbox and drag handle for each tool.](../help-img/toolbar-configuration.webp)
 
 ## Change the order
 

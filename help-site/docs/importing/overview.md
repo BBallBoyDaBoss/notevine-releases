@@ -13,13 +13,15 @@ Import brings a PDF, picture, Word or PowerPoint file, or a note from another ap
 ## Import a file
 
 1. Open the notebook. Tap Import in the toolbar, or open the add menu.
-2. Choose Import PDF, Import images, Import documents or Import notes and drawings.
+2. Choose an import action for your file type, or tap Scan document.
 3. Pick the file. Notevine checks the file's content, not only its name, before it imports.
 4. Wait for the import to finish. You can cancel it while it runs.
 
+![The Add to document menu shows the import actions and the current page position.](../help-img/add-page-menu.webp)
+
 ## Choose where the pages go
 
-Under the import settings, choose where new pages go. The choices are after the current page, before the current page, as the first page, or as the last page.
+Tap Position to choose After current, Before current, First page or Last page. The menu shows your current choice when it closes the list.
 
 ## Drag a file into Infinite view
 
@@ -31,7 +33,7 @@ The whole import is one undo step. Undo removes it, and Redo brings it back.
 
 ## Scan a document
 
-Choose Scan document to use the camera-based scanner. The scanner comes from Google Play services. Its first use may download a small component.
+Tap Scan document to use the camera-based scanner. Google Play services may download a small component the first time you scan.
 
 ## Imported documents
 

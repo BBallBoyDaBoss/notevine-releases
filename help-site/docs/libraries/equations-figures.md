@@ -38,9 +38,9 @@ If the source has an error, the preview shows the error.
 
 The options row matches the main toolbar.
 
-![The Type tab with the LaTeX field at 1, group chips at 2, keypad at 3, preview at 4 and the Draw tab at 5.](../help-img/equation-type-keypad.webp)
+![The Type tab with the LaTeX field at 1, group chips at 2 and the keypad at 3.](../help-img/equation-type-keypad.webp)
 
-![The Draw tab with the tool row at 1, color swatches at 2, line style at 3, the equation at 4, Cancel at 5 and Save at 6.](../help-img/equation-markup-editor.webp)
+![The Draw tab with the tool row at 1, color swatches at 2 and Save at 3.](../help-img/equation-markup-editor.webp)
 
 **Save** keeps the name, LaTeX and markup. **Cancel** discards them. Saving does not place the item. Markup follows the LaTeX when you place the equation.
 

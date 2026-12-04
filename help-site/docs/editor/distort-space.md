@@ -29,7 +29,7 @@ Tap Uniform resize or Freeform resize to return to normal resize. Ink and shapes
 
 Insert space moves content to make room on a page or canvas.
 
-1. Draw a lasso around the area. Then tap Insert space in the selection toolbar.
+1. Draw a lasso around the area. Then tap Insert space in the More menu (or on the toolbar when the lasso is empty).
 2. Drag down or up from where the space should start. For a vertical split, drag sideways.
 3. Lift to finish. The action ends after one drag.
 

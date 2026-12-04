@@ -1,22 +1,20 @@
 ---
 title: "Where your notes are stored"
-description: "Notevine keeps your notebooks on this tablet. Choose a folder too, and it saves a portable copy of each notebook there."
+description: "Notevine keeps your notebooks on this tablet and saves a portable copy of each one in the folder you choose."
 ---
 [Help](../index.md) &gt; Getting Started
 { .nv-crumbs }
 
 # Where your notes are stored
 
-Notevine keeps your notebooks on this tablet. Choose a folder too, and it saves a portable copy of each notebook there.
+Notevine keeps your notebooks on this tablet and saves a portable copy of each one in the folder you choose.
 { .nv-summary }
 
 ## Where notebooks live
 
 1. Notevine always keeps a private working copy of each notebook on the tablet, so writing is fast and works offline.
-2. To keep copies you can reach, open Settings, Library and files, Notebook storage, and choose a folder.
-3. Notevine then saves a .noteful copy of each notebook in that folder after you edit it. These are ordinary files you can copy to a computer or a USB drive.
-
-> With app storage only, uninstalling Notevine or clearing its data deletes your notebooks.
+2. When you first set up Notevine, you choose a folder. Notevine saves a .notevine copy of each notebook there after you edit it. These are ordinary files you can copy to a computer or a USB drive, and they stay if you uninstall the app.
+3. To change the folder, open Settings, Library and files, Notebook storage.
 
 ## Storage use
 

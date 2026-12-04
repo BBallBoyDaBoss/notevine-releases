@@ -1,73 +1,62 @@
 # Changelog
 
-Every Notevine release, newest first. The app shows the same notes under What's new.
+## Beta 0.1.0
 
-## alpha 0.9.5
+This is the first public beta of Notevine, a handwriting app for Android tablets. Your notebooks stay on your tablet, and you don't need an account.
 
-_Send pages to your AI sidebar, 2026-11-24_
+### Writing
 
-### New
-- ChatGPT, Claude and Gemini in the sidebar can get what is on screen, or the pages you are looking at. You see the picture first, and nothing is sent until you tap Attach.
-- Share pages with or without their annotations.
-- Lasso something and send it to your assistant, or drag a new lasso screenshot into the sidebar.
-- Drag selected text from an assistant onto your page.
-- The layer toolbar shows your first pages and your base ink, so a new notebook has layers from the start. Existing notebooks keep their layers exactly.
-- On Samsung tablets the pen hover circle is off at first, because they show their own pointer. Settings, Pen has a switch.
+- **Pens and brushes.** Write with a fountain pen, ballpoint or fine liner, sketch with pencils, and paint with watercolor, gouache, oil and more. Paint brushes show their texture as you draw. Each brush has its own settings, and you can save your favorites as presets.
+- **Hold to shape.** Hold the pen at the end of a stroke and it snaps to a straight line, circle or other shape.
+- **Lasso.** Circle anything to move, resize, rotate, recolor or copy it. Distort a selection to change its perspective, or push your lines apart to make room for a missed sentence. You can also save a selection as a symbol or send it to an AI assistant.
+- **Ruler and guides.** A ruler, set square and protractor, plus mirror and radial symmetry.
+- **Handwriting to text.** Select your writing and turn it into editable text.
+- **More on the page.** Typed text, tables, sticky notes, stickers, pictures and tape strips.
+- **Hold to undo.** Hold Undo or Redo to step back or forward quickly.
 
-### Improved
-- Hold to straighten accepts rounded corners from fast drawing and lines that go past the start.
-- Hold to straighten also straightens zigzags and other lines with sharp corners.
-- The pen hover circle stays away while you write.
-- The eraser goes up to 100 mm, and in Infinite it keeps its size on screen at any zoom.
-- A lasso selects an item once a tenth of it is inside.
-- Two fingers zoom and turn the canvas with a soft start, so a pan stays a pan.
-- The quick wheel unfolds along its arc, closes after 4 seconds without use, and no longer opens on a double-click of the pen button.
-- The minimap shows all free-canvas writing, however small.
-- Menus, popups and dialogs open and close with one motion.
-- Assistant pages switch without overlap, resize once when you let go, and use less memory in the background.
-- Notevine asks before it arranges document layers as clusters. Opening a notebook never moves its pages.
+### Pages and the infinite canvas
 
-### Fixed
-- Ink zoomed out in Infinite no longer turns soft and thick while you write.
-- Weekly tasks on Home sign in again through your school by themselves when the school remembers this tablet, and refresh while Home stays open.
-- A held shape in Infinite no longer disappears for a moment.
-- Live ink runs past sharp bounces, as in h, m and n, less.
-- Page areas that could wait for a PDF picture until you scrolled are now told when it arrives.
-- A picture is sent only to the assistant's own page, never to a sign-in page or another site.
+- **Two ways to view one notebook.** Read a notebook as pages, like a paper notebook, or spread every page out on one infinite canvas. Switch at any time with one tap, and your writing stays where it is. On the canvas you can write between pages, arrange pages any way you like, and jump around with a minimap.
+- **Sections and clusters.** Bookmark a page to start a section. On the canvas, each section can sit in its own cluster.
+- **Paper.** Ruled, grid, dot, isometric, music staff or plain, in the size and color you want.
+- **Layers.** Hide, lock or fade parts of your notes without deleting them.
+- **Links.** Link any object to a page, section, saved view, another notebook or a website.
 
-## alpha 0.9.0 rev 6
+### Your library
 
-_Support page, Help home and a bigger example notebook, 2026-11-23_
+- **Folders and favorites.** Keep notebooks in folders, star the pages you use most, and pin them to your Home screen.
+- **Search.** Find typed text and PDF text. After a one-time download, search finds your handwriting too.
+- **Copies you can keep.** During setup, choose a folder for portable copies of your notebooks. They stay on your tablet if you uninstall the app.
 
-### New
-- Support Notevine is a new Settings tab, and a link appears at the end of setup. Tips on Ko-fi help fund development and unlock nothing.
-- The example notebook is now a full Biology 101 course with pages grouped into clusters on the canvas. It opens after setup.
-- Help shows how Canvas works with your weekly tasks.
-- Help has a Help home entry at the top of the topic list and a home button in the top bar. Either one returns to the home screen in one tap.
+### Bring in your notes
 
-### Improved
-- The guided tour cards in Help fill the full width and match the article cards.
-- Folder and note cards on Home rise slightly when you hover over them.
+- **Move from another app.** Import your notebooks from Goodnotes, Notability, Notewise, Samsung Notes and OneNote, with your handwriting kept as editable ink where the export allows it. Notevine shows a preview first, so you choose what to bring in. If a large import stops, it picks up where it left off, and a report lists anything it couldn't convert.
+- **PDFs and documents.** Open a PDF and write on it like paper. Scan worksheets with your camera, and import pictures, Word files and PowerPoint slides. On the infinite canvas, a document can be its own layer next to your notes.
 
-### Fixed
-- Help opens on its home screen at the top after the app restarts or updates. It keeps your place only while the app stays open.
+### Export and share
 
-## alpha 0.9.0 rev 3
+- **PDF and images.** Export a whole notebook, a range of pages or part of the canvas as PDF, PNG or WebP.
+- **Notevine files.** Save a full editable copy of a notebook as a `.notevine` file.
 
-_Tours, updates and taskbar fixes, 2026-11-22_
+### Audio and video
 
-### New
-- When a new version is out, a card shows what changed, with Download now and a progress bar.
-- Tours for the extensions (Calculator, Canvas, Files with drag and drop, and the equation and symbol libraries) and for making ink and document layers.
-- With the quick wheel on, double-click the pen button to go back to the pen.
+- **Record while you write.** Start a recording during a lecture and keep writing. When you play it back, your writing appears in the order you wrote it, so you can see what you noted at each moment. Tap any word to jump to what was being said when you wrote it.
+- **Video on the page.** Add video files or YouTube and Vimeo links, and trim them.
 
-### Improved
-- Guided tours have a new card, and the screen is no longer dimmed, so every panel works during a step.
-- What's new has its own place in Settings and a new look. The update card matches it.
-- Toolbar settings are now part of General.
-- With a pinned taskbar, Notevine stays above it, and the layer toolbar centres in the space you can see.
+### Extras
 
-### Fixed
-- Tours no longer stop after the first step in a notebook that syncs.
-- The tour's select step let you pick the lasso but not circle a word.
-- The tour card could sit under the taskbar.
+- **Calculator.** A calculator beside your notes that keeps exact fractions, solves algebra, works through calculus and converts units. Graph several functions at once and trace along them. Any result or graph goes straight into your notes with one tap.
+- **Equations and symbols.** Insert editable equations, science figures and symbols, or save your own drawings as symbols.
+- **Canvas LMS.** Open your school's Canvas site in a panel next to your notebook. A weekly view lists your assignments by course and shows what is done and what is due.
+- **AI assistant sidebar.** Open ChatGPT, Claude or Gemini beside your notes and send them a page or a selection.
+
+### Make it yours
+
+- Light and dark themes, a toolbar you can move and rearrange, and a left-handed layout.
+- Built-in help with pictures, plus short guided tours inside a sample notebook.
+
+### Known limits
+
+This is a beta. Some imports convert only part of the original, and Word or PowerPoint layouts can shift. Canvas LMS works only if your school allows it.
+
+The [Notevine help guide](https://bballboydaboss.github.io/notevine-releases/) has setup steps and file format details.

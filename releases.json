@@ -1,112 +1,32 @@
 {
-    "schema":  1,
-    "releasesPage":  "https://github.com/BBallBoyDaBoss/notevine-releases/releases",
-    "releases":  [
-                     {
-                         "versionCode":  353,
-                         "versionName":  "alpha 0.9.5",
-                         "date":  "2026-11-24",
-                         "title":  "Send pages to your AI sidebar",
-                         "new":  [
-                                     "ChatGPT, Claude and Gemini in the sidebar can get what is on screen, or the pages you are looking at. You see the picture first, and nothing is sent until you tap Attach.",
-                                     "Share pages with or without their annotations.",
-                                     "Lasso something and send it to your assistant, or drag a new lasso screenshot into the sidebar.",
-                                     "Drag selected text from an assistant onto your page.",
-                                     "The layer toolbar shows your first pages and your base ink, so a new notebook has layers from the start. Existing notebooks keep their layers exactly.",
-                                     "On Samsung tablets the pen hover circle is off at first, because they show their own pointer. Settings, Pen has a switch."
-                                 ],
-                         "improved":  [
-                                          "Hold to straighten accepts rounded corners from fast drawing and lines that go past the start.",
-                                          "Hold to straighten also straightens zigzags and other lines with sharp corners.",
-                                          "The pen hover circle stays away while you write.",
-                                          "The eraser goes up to 100 mm, and in Infinite it keeps its size on screen at any zoom.",
-                                          "A lasso selects an item once a tenth of it is inside.",
-                                          "Two fingers zoom and turn the canvas with a soft start, so a pan stays a pan.",
-                                          "The quick wheel unfolds along its arc, closes after 4 seconds without use, and no longer opens on a double-click of the pen button.",
-                                          "The minimap shows all free-canvas writing, however small.",
-                                          "Menus, popups and dialogs open and close with one motion.",
-                                          "Assistant pages switch without overlap, resize once when you let go, and use less memory in the background.",
-                                          "Notevine asks before it arranges document layers as clusters. Opening a notebook never moves its pages."
-                                      ],
-                         "fixed":  [
-                                       "Ink zoomed out in Infinite no longer turns soft and thick while you write.",
-                                       "Weekly tasks on Home sign in again through your school by themselves when the school remembers this tablet, and refresh while Home stays open.",
-                                       "A held shape in Infinite no longer disappears for a moment.",
-                                       "Live ink runs past sharp bounces, as in h, m and n, less.",
-                                       "Page areas that could wait for a PDF picture until you scrolled are now told when it arrives.",
-                                       "A picture is sent only to the assistant\u0027s own page, never to a sign-in page or another site."
-                                   ],
-                         "minSdk":  31,
-                         "notesUrl":  "https://github.com/BBallBoyDaBoss/notevine-releases/releases/tag/v0.9.5",
-                         "apk":  {
-                                     "url":  "https://github.com/BBallBoyDaBoss/notevine-releases/releases/download/v0.9.5/Notevine-0.9.5.apk",
-                                     "sha256":  "518964aacd99bd401f95e6b76f87e13fcdf930d94adf30e8cbc45eeef6d9030a",
-                                     "size":  25799576,
-                                     "abis":  [
-                                                  "arm64-v8a"
-                                              ]
-                                 }
-                     },
-                     {
-                         "versionCode":  348,
-                         "versionName":  "alpha 0.9.0 rev 6",
-                         "date":  "2026-11-23",
-                         "title":  "Support page, Help home and a bigger example notebook",
-                         "new":  [
-                                     "Support Notevine is a new Settings tab, and a link appears at the end of setup. Tips on Ko-fi help fund development and unlock nothing.",
-                                     "The example notebook is now a full Biology 101 course with pages grouped into clusters on the canvas. It opens after setup.",
-                                     "Help shows how Canvas works with your weekly tasks.",
-                                     "Help has a Help home entry at the top of the topic list and a home button in the top bar. Either one returns to the home screen in one tap."
-                                 ],
-                         "improved":  [
-                                          "The guided tour cards in Help fill the full width and match the article cards.",
-                                          "Folder and note cards on Home rise slightly when you hover over them."
-                                      ],
-                         "fixed":  [
-                                       "Help opens on its home screen at the top after the app restarts or updates. It keeps your place only while the app stays open."
-                                   ],
-                         "minSdk":  31,
-                         "notesUrl":  "https://github.com/BBallBoyDaBoss/notevine-releases/releases/tag/v0.9.0-rev6",
-                         "apk":  {
-                                     "url":  "https://github.com/BBallBoyDaBoss/notevine-releases/releases/download/v0.9.0-rev6/Notevine-0.9.0-rev6.apk",
-                                     "sha256":  "2dcf305c5bd1a4fae843d95d14633e356989feb8eb4e178581100c188409db2b",
-                                     "size":  25779039,
-                                     "abis":  [
-                                                  "arm64-v8a"
-                                              ]
-                                 }
-                     },
-                     {
-                         "versionCode":  345,
-                         "versionName":  "alpha 0.9.0 rev 3",
-                         "date":  "2026-11-22",
-                         "title":  "Tours, updates and taskbar fixes",
-                         "new":  [
-                                     "When a new version is out, a card shows what changed, with Download now and a progress bar.",
-                                     "Tours for the extensions (Calculator, Canvas, Files with drag and drop, and the equation and symbol libraries) and for making ink and document layers.",
-                                     "With the quick wheel on, double-click the pen button to go back to the pen."
-                                 ],
-                         "improved":  [
-                                          "Guided tours have a new card, and the screen is no longer dimmed, so every panel works during a step.",
-                                          "What\u0027s new has its own place in Settings and a new look. The update card matches it.",
-                                          "Toolbar settings are now part of General.",
-                                          "With a pinned taskbar, Notevine stays above it, and the layer toolbar centres in the space you can see."
-                                      ],
-                         "fixed":  [
-                                       "Tours no longer stop after the first step in a notebook that syncs.",
-                                       "The tour\u0027s select step let you pick the lasso but not circle a word.",
-                                       "The tour card could sit under the taskbar."
-                                   ],
-                         "minSdk":  31,
-                         "notesUrl":  "https://github.com/BBallBoyDaBoss/notevine-releases/releases/tag/v0.9.0-rev3",
-                         "apk":  {
-                                     "url":  "https://github.com/BBallBoyDaBoss/notevine-releases/releases/download/v0.9.0-rev3/Notevine-0.9.0-rev3.apk",
-                                     "sha256":  "878b566e8e08c303cc53bd8177198e2e3c7620ac25028136af968b65fc6ad0ac",
-                                     "size":  25373367,
-                                     "abis":  [
-                                                  "arm64-v8a"
-                                              ]
-                                 }
-                     }
-                 ]
+  "schema": 1,
+  "releasesPage": "https://github.com/BBallBoyDaBoss/notevine-releases/releases",
+  "releases": [
+    {
+      "versionCode": 369,
+      "versionName": "beta 0.1.0",
+      "date": "2026-12-04",
+      "title": "Welcome to the public beta",
+      "packageName": "app.notevine",
+      "public": true,
+      "new": [
+        "Read a notebook as pages, or spread every page out on an infinite canvas. Switch at any time.",
+        "Write with pens, pencils, highlighters and paint brushes, and hold at the end of a stroke to make a shape.",
+        "Import your notebooks from Goodnotes, Notability, Notewise, Samsung Notes or OneNote, or write on PDFs.",
+        "Record a lecture while you write, then tap any word to hear what was said at that moment.",
+        "Use the calculator, equation library, Canvas LMS and AI sidebar beside your notes.",
+        "Open Help for picture guides and short tours you can try in a sample notebook."
+      ],
+      "minSdk": 31,
+      "notesUrl": "https://github.com/BBallBoyDaBoss/notevine-releases/releases/tag/v0.1.0",
+      "apk": {
+        "url": "https://github.com/BBallBoyDaBoss/notevine-releases/releases/download/v0.1.0/Notevine-beta-0.1.0.apk",
+        "sha256": "ac500cf8041a38af696e51cc1f322294617c23d6197a1882520dbf638bbdb17f",
+        "size": 25915018,
+        "abis": [
+          "arm64-v8a"
+        ]
+      }
+    }
+  ]
 }

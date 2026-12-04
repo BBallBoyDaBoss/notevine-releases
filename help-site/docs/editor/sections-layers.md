@@ -12,70 +12,67 @@ Document layers group bookmarked pages. Ink layers hold your writing across the 
 
 ## Document layers
 
-A document layer is a group of pages that you bookmark. In infinite canvas view, a document layer moves with its pages. A hidden document layer is left out of infinite canvas exports. Page exports can still include its pages.
+A document layer groups bookmarked pages. In infinite canvas view, it moves with its pages, and hiding it excludes it from infinite canvas exports.
 
-A new notebook has one implicit page group, named All pages, and one base ink layer. The layer toolbar shows both as outlined tiles.
-
-On the Document layers tab, tap the plus to open the Pages panel. Bookmark a page there to start a document layer.
+A new notebook has an outlined All pages group and one base ink layer. On the Document layers tab, tap the plus to open the Pages panel and bookmark a page to start a layer.
 
 ## Ink layers
 
-Ink layers hold writing across the whole notebook, in both views. A higher ink layer covers a lower one. The layer toolbar has two tabs, Document layers and Ink layers.
+Ink layers hold writing across the notebook, with higher layers covering lower ones.
 
-1. Tap a layer to write on it. An outline marks it. Tap it again to return to the notebook's own ink.
-2. Press and hold an ink layer for its settings.
-3. Press, hold and drag a layer to reorder it.
-4. On the Ink layers tab, tap the plus to add an ink layer.
+1. Tap a layer to write on it, or tap it again to return to the base ink layer.
+2. Press and hold an ink layer for its settings, or drag it to reorder.
+3. On the Ink layers tab, tap the plus to add a layer.
 
-To move writing to its own layer, select it with the lasso, open More and tap New ink layer or Move to ink layer.
+To move writing to its own layer, select it with the lasso, open More, and tap New ink layer or Move to ink layer.
 
 ## Grabbers
 
-In infinite canvas view, each page and layer has a grabber. A grabber is a small handle at its edge.
+In infinite canvas view, each page and layer has a grabber handle at its edge.
 
-1. Tap a page's grabber to open its menu. It has the same actions as the page's menu in the Pages panel.
-2. Tap a layer's grabber to open its menu, with Fit layer, Arrange pages, Rename, Lock position and more.
+1. Tap a page's grabber to open its menu (with Recent copies, Copy link and Add to Home screen under More).
+2. Tap a layer's grabber for Fit layer, Hide, Rename, Arrange pages, Export layer and Delete layer. Tap More for other actions.
 3. Press a grabber and drag to move its page or layer.
 
-![A page's grabber menu at callout 1, with Hide from canvas, Duplicate, Copy, Copy link, Paste after, Page setup and Delete page.](../help-img/page-grabber-menu.webp)
+![Page 1 menu with Hide from canvas at callout 1. The menu also shows Lock position, Duplicate, Copy, Paste after, Page setup and More.](../help-img/page-grabber-menu.webp)
 
-![A layer's grabber menu on the infinite canvas, with Fit layer at callout 1, Arrange pages at 2, Rename at 3 and Lock position at 4.](../help-img/layer-grabber-menu.webp)
+![The Cell layer menu with Fit layer at callout 1, Arrange pages at 2, Export layer at 3 and More at 4.](../help-img/layer-grabber-menu.webp)
 
-Hide from Infinite Canvas removes a page or layer from the canvas. It also leaves it out of infinite canvas exports.
+Hide from canvas removes a page or layer from the canvas and its exports.
 
 ## Layer color
 
-Tap a layer's grabber. The layer color swatches sit at the bottom of its menu.
+Tap a layer's grabber, then tap Color at the bottom of its menu to show the swatches.
 
 1. Tap a swatch to color the layer.
-2. Tap the rainbow plus at the end of the swatches to open a custom color picker. Choose a color and tap Save.
+2. Tap the rainbow plus for a custom color, then tap Save.
 3. Tap the crossed circle to clear the layer's color.
 
-![The layer color swatches in the layer menu at callout 1, the rainbow plus at 2 and the crossed circle at 3.](../help-img/layer-color-swatches.webp)
+![The layer color swatches at callout 1, at the bottom of the layer menu. The last two are the crossed circle and the rainbow plus.](../help-img/layer-color-swatches.webp)
 
 ![The Choose color dialog with a color picker at callout 1, a hex field at 2 and Save and Cancel buttons, with Save at 3.](../help-img/layer-color-picker.webp)
 
 ## Open the Pages panel
 
-On the Document layers tab, tap the plus to open the Pages panel beside the layers sidebar. Choose a page to manage its layers. The plus at the bottom of the Pages panel adds a page.
+On the Document layers tab, tap the plus to open the Pages panel beside the layers sidebar.
 
 ![The Pages on canvas panel with page thumbnails and add controls.](../help-img/pages-panel.webp)
 
 ## Merge layers
 
-- Merge below combines an ink layer with the ink layer under it.
-- Merge all combines all ink layers. Notevine asks first.
+- Merge below combines an ink layer with the layer under it.
+- Merge all combines all ink layers after confirmation.
 - Document layers cannot be merged.
 
 ## Arrange as clusters
 
 ![Biology 101 arranged as clusters.](../help-img/canvas-clusters.webp)
 
-Notebooks keep their layers when you open them. In infinite canvas view, Notevine asks once per notebook whether to arrange document layers as clusters. You can also open Canvas and arrange from the notebook menu (the three dots) to arrange pages and sections or turn on Arrange canvas.
+In infinite canvas view, Notevine asks once per notebook whether to arrange document layers as clusters. You can also open Canvas and arrange from the notebook menu.
 
 ## Undo and hidden content
 
-Changes to layers can be undone. Hidden layers stay in the notebook. Exports leave out hidden ink layers.
+Layer changes can be undone. Hidden ink layers are left out of exports.
 
 ## Related topics
 

@@ -28,6 +28,8 @@ New notebooks start with blank paper. Choose lined, grid, dots, isometric or mus
 
 A notebook has a default paper for new pages. Use it when most of your pages share one type.
 
+In Page setup, open More options for line spacing, pattern color, Scale writing to fit and Default for new pages.
+
 ## Notes
 
 Paper is the background of a page. Your writing sits on top of it.

@@ -40,7 +40,7 @@ On the page, the video starts at the left handle and pauses at the right handle.
 ## Change the trim later
 
 1. Select the video.
-2. Tap Edit video in the selection menu. The same popup opens with the current trim.
+2. Tap Edit video in the selection toolbar.
 3. Move the handles, then tap Save. Undo restores the old trim.
 
 ## Play a video
