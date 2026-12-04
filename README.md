@@ -6,13 +6,13 @@
 
 > **Pre-release software.** Notevine is in public beta, so expect rough edges. Keep copies of notes you can't lose. Notevine is provided as is, without warranty of any kind.
 
-<a href="https://github.com/BBallBoyDaBoss/notevine-releases/releases"><b>Download Notevine</b></a>
+<a href="https://github.com/notevine/notevine-releases/releases"><b>Download Notevine</b></a>
 <br>
 <sub>Android 12 or newer, 64-bit ARM tablet, about 26 MB</sub>
 <br>
-<a href="https://bballboydaboss.github.io/notevine-releases/">Help guide</a> &nbsp;&nbsp; <a href="https://github.com/BBallBoyDaBoss/notevine-releases/issues/new/choose">Report a bug or send an idea</a>
+<a href="https://notevine.github.io/notevine-releases/">Help guide</a> &nbsp;&nbsp; <a href="https://github.com/notevine/notevine-releases/issues/new/choose">Report a bug or send an idea</a>
 
-[![Latest release](https://img.shields.io/github/v/release/BBallBoyDaBoss/notevine-releases?include_prereleases&label=latest&color=0166FE)](https://github.com/BBallBoyDaBoss/notevine-releases/releases)
+[![Latest release](https://img.shields.io/github/v/release/notevine/notevine-releases?include_prereleases&label=latest&color=0166FE)](https://github.com/notevine/notevine-releases/releases)
 ![Android 12+](https://img.shields.io/badge/Android-12%2B-0166FE)
 ![Tablets, stylus first](https://img.shields.io/badge/tablets-stylus%20first-0166FE)
 ![No account, no ads](https://img.shields.io/badge/no%20account-no%20ads-0166FE)
@@ -200,7 +200,7 @@ Link a folder or notebook to a Canvas course to see the course's upcoming work a
 
 ## Install
 
-1. Open the [releases page](https://github.com/BBallBoyDaBoss/notevine-releases/releases) on your tablet. In the newest release, tap the `.apk` file under **Assets**.
+1. Open the [releases page](https://github.com/notevine/notevine-releases/releases) on your tablet. In the newest release, tap the `.apk` file under **Assets**.
 2. If Android blocks the install, tap **Settings** and turn on **Allow from this source**.
 3. Go back, then tap **Install**.
 4. Open Notevine and follow the four setup screens.
@@ -219,7 +219,7 @@ a0cbebc47ea3ff2b90efaba801d6a2cb7ee10f1865f8b6cf67be1ed8d14ef1c2
 
 ## Help guide
 
-[Open the Notevine Help site](https://bballboydaboss.github.io/notevine-releases/) for guides on getting started, writing and organizing notes, importing notebooks, and exporting your work.
+[Open the Notevine Help site](https://notevine.github.io/notevine-releases/) for guides on getting started, writing and organizing notes, importing notebooks, and exporting your work.
 
 ## Updates
 
@@ -229,7 +229,7 @@ To check yourself, open **Settings, Help and about** and tap **Check now**. Note
 
 Install over the old version. Do not uninstall first, because uninstalling deletes Notevine's private storage.
 
-Turn off **Check once a day** under **Settings, Help and about** to stop the daily check. The app reads [releases.json](https://raw.githubusercontent.com/BBallBoyDaBoss/notevine-releases/main/releases.json) from this repository to find new versions.
+Turn off **Check once a day** under **Settings, Help and about** to stop the daily check. The app reads [releases.json](https://raw.githubusercontent.com/notevine/notevine-releases/main/releases.json) from this repository to find new versions.
 
 ## Requirements
 
@@ -267,7 +267,7 @@ Notevine has no account, no ads and no analytics. Read the [privacy policy](PRIV
 
 ## Feedback
 
-To report a bug or send an idea, use **Report a bug** or **Send feedback** in the app's **Settings, Help and about**, or [open an issue](https://github.com/BBallBoyDaBoss/notevine-releases/issues/new/choose). The app fills in your version and tablet for you. Reports are public, so leave out private information. To report a security problem privately, read [SECURITY.md](SECURITY.md). [CONTRIBUTING.md](CONTRIBUTING.md) explains how reports are handled.
+To report a bug or send an idea, use **Report a bug** or **Send feedback** in the app's **Settings, Help and about**, or [open an issue](https://github.com/notevine/notevine-releases/issues/new/choose). The app fills in your version and tablet for you. Reports are public, so leave out private information. To report a security problem privately, read [SECURITY.md](SECURITY.md). [CONTRIBUTING.md](CONTRIBUTING.md) explains how reports are handled.
 
 ## License
 

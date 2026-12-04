@@ -59,4 +59,4 @@ This is the first public beta of Notevine, a handwriting app for Android tablets
 
 This is a beta. Some imports convert only part of the original, and Word or PowerPoint layouts can shift. Canvas LMS works only if your school allows it.
 
-The [Notevine help guide](https://bballboydaboss.github.io/notevine-releases/) has setup steps and file format details.
+The [Notevine help guide](https://notevine.github.io/notevine-releases/) has setup steps and file format details.

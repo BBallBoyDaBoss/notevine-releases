@@ -1,7 +1,7 @@
 site_name: Notevine Help
-site_url: https://bballboydaboss.github.io/notevine-releases/
+site_url: https://notevine.github.io/notevine-releases/
 site_description: How to use Notevine, the handwriting app for Android tablets.
-repo_url: https://github.com/BBallBoyDaBoss/notevine-releases
+repo_url: https://github.com/notevine/notevine-releases
 repo_name: notevine-releases
 edit_uri: ""
 copyright: Notevine is pre-release software, provided as is, without warranty of any kind.
@@ -44,10 +44,10 @@ extra:
   generator: false
   social:
     - icon: material/download
-      link: https://github.com/BBallBoyDaBoss/notevine-releases/releases
+      link: https://github.com/notevine/notevine-releases/releases
       name: Download Notevine
     - icon: material/bug-outline
-      link: https://github.com/BBallBoyDaBoss/notevine-releases/issues/new/choose
+      link: https://github.com/notevine/notevine-releases/issues/new/choose
       name: Report a bug or send feedback
 
 plugins:

@@ -1,6 +1,6 @@
 # Security
 
-To report a security problem in Notevine, use **Report a vulnerability** on the [Security tab](https://github.com/BBallBoyDaBoss/notevine-releases/security/advisories/new) of this repository. The report stays private until a fix is out.
+To report a security problem in Notevine, use **Report a vulnerability** on the [Security tab](https://github.com/notevine/notevine-releases/security/advisories/new) of this repository. The report stays private until a fix is out.
 
 Do not post security problems as public issues. Include the app version (Settings, Help and about), your Android version, and the steps to reproduce.
 

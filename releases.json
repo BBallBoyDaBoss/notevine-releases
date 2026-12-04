@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "releasesPage": "https://github.com/BBallBoyDaBoss/notevine-releases/releases",
+  "releasesPage": "https://github.com/notevine/notevine-releases/releases",
   "releases": [
     {
       "versionCode": 369,
@@ -18,9 +18,9 @@
         "Open Help for picture guides and short tours you can try in a sample notebook."
       ],
       "minSdk": 31,
-      "notesUrl": "https://github.com/BBallBoyDaBoss/notevine-releases/releases/tag/v0.1.0",
+      "notesUrl": "https://github.com/notevine/notevine-releases/releases/tag/v0.1.0",
       "apk": {
-        "url": "https://github.com/BBallBoyDaBoss/notevine-releases/releases/download/v0.1.0/Notevine-beta-0.1.0.apk",
+        "url": "https://github.com/notevine/notevine-releases/releases/download/v0.1.0/Notevine-beta-0.1.0.apk",
         "sha256": "ac500cf8041a38af696e51cc1f322294617c23d6197a1882520dbf638bbdb17f",
         "size": 25915018,
         "abis": [

@@ -1,6 +1,6 @@
 # Install, update and keep your notes safe
 
-For how to use each tool and feature, read the [Notevine Help guide](https://bballboydaboss.github.io/notevine-releases/). It is the same guide as in the app.
+For how to use each tool and feature, read the [Notevine Help guide](https://notevine.github.io/notevine-releases/). It is the same guide as in the app.
 
 ## Requirements
 
@@ -9,7 +9,7 @@ For how to use each tool and feature, read the [Notevine Help guide](https://bba
 
 ## Install
 
-1. Open the [releases page](https://github.com/BBallBoyDaBoss/notevine-releases/releases) on your tablet.
+1. Open the [releases page](https://github.com/notevine/notevine-releases/releases) on your tablet.
 2. In the newest release, download the `.apk` file under **Assets**.
 3. Open the file. If Android asks, allow your browser to install apps, then tap **Install**.
 

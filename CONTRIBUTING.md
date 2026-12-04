@@ -8,17 +8,17 @@ Notevine is made by one developer, and its source code is not public. You can st
 2. Say what you did, what you expected, and what happened instead. Add the steps to make it happen again, or the last thing you did before it.
 3. If you can, attach a diagnostics report: **Settings, Help and about, Save diagnostics report**. It holds no notebook content. Read it before you attach it.
 
-You can also [open a bug report on GitHub](https://github.com/BBallBoyDaBoss/notevine-releases/issues/new?template=bug_report.yml) directly.
+You can also [open a bug report on GitHub](https://github.com/notevine/notevine-releases/issues/new?template=bug_report.yml) directly.
 
 Reports are public. Leave out names, notes and anything else private. To report a security problem, use the private form described in [SECURITY.md](SECURITY.md).
 
 ## Share an idea
 
-Tap **Send feedback** in **Settings, Help and about**, or [open the feedback form](https://github.com/BBallBoyDaBoss/notevine-releases/issues/new?template=feedback.yml). Search the [open issues](https://github.com/BBallBoyDaBoss/notevine-releases/issues) first. If your idea is already there, add a thumbs-up to it instead of a new issue; the count helps decide what comes next.
+Tap **Send feedback** in **Settings, Help and about**, or [open the feedback form](https://github.com/notevine/notevine-releases/issues/new?template=feedback.yml). Search the [open issues](https://github.com/notevine/notevine-releases/issues) first. If your idea is already there, add a thumbs-up to it instead of a new issue; the count helps decide what comes next.
 
 ## Fix the help guide
 
-The [help guide](https://bballboydaboss.github.io/notevine-releases/) is generated from the help inside the app, so it can't be edited here directly. If a page is wrong, out of date or hard to follow, open a feedback issue with the page's link and what should change. The fix goes into the next build and the website together.
+The [help guide](https://notevine.github.io/notevine-releases/) is generated from the help inside the app, so it can't be edited here directly. If a page is wrong, out of date or hard to follow, open a feedback issue with the page's link and what should change. The fix goes into the next build and the website together.
 
 ## What happens to a report
 

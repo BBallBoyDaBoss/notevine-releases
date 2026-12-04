@@ -36,4 +36,4 @@ Notevine does not knowingly collect information from anyone.
 
 ## Changes and contact
 
-Changes to this policy appear in this file and in the release notes. For questions, open an issue in this repository: https://github.com/BBallBoyDaBoss/notevine-releases/issues
+Changes to this policy appear in this file and in the release notes. For questions, open an issue in this repository: https://github.com/notevine/notevine-releases/issues

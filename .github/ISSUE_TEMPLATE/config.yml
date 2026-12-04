@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Notevine Help
-    url: https://bballboydaboss.github.io/notevine-releases/
+    url: https://notevine.github.io/notevine-releases/
     about: How to use every tool and feature. The same guide is in the app.
   - name: Install, update and back up
-    url: https://github.com/BBallBoyDaBoss/notevine-releases/blob/main/SUPPORT.md
+    url: https://github.com/notevine/notevine-releases/blob/main/SUPPORT.md
     about: Installing, updating, backups and moving to a new tablet.
   - name: Report a security problem privately
-    url: https://github.com/BBallBoyDaBoss/notevine-releases/security/advisories/new
+    url: https://github.com/notevine/notevine-releases/security/advisories/new
     about: Security problems go here, not in a public issue.
