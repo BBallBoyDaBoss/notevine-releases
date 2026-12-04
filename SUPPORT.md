@@ -23,7 +23,14 @@ Notevine checks for new versions once a day. When one is out, the update card sh
 - The first time, Android asks you to allow Notevine to install apps.
 - Updating keeps all your notebooks and settings.
 
-You can install newer public beta builds over your current public beta. For alpha 0.9.5 and earlier, the public beta installs alongside the alpha. Follow the [alpha migration steps](README.md#coming-from-an-alpha-build) and keep the alpha installed until you have checked your notebooks in the beta. Uninstalling deletes the app's private storage.
+You can install newer public beta builds over your current public beta. Uninstalling deletes the app's private storage.
+
+### Move from alpha 0.9.5 or earlier
+
+The public beta installs alongside the alpha. Keep the alpha installed until you have opened your notebooks in the beta.
+
+- If your notebook folder is visible in Android Files, copy it first. In the beta, open **Settings ? Library and files ? Notebook storage** and choose the copy. The beta reads both `.noteful` and `.notevine` files.
+- If the notebooks are stored inside the alpha, export them there as Notevine files, then import those files in the beta.
 
 ## Back up your notes
 

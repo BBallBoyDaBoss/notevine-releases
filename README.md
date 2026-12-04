@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/images/logo.png" alt="Notevine logo: a pen wrapped in a vine on a blue background" width="112">
-
 # Notevine
 
 **A handwritten notes app for Android tablets, with pages and an infinite canvas.**
@@ -21,7 +19,7 @@
 
 <br>
 
-<img src="docs/images/hero.webp" alt="Notevine open to Biology 101, with handwritten photosynthesis notes and diagrams across the canvas" width="100%">
+<img src="docs/images/hero.webp" alt="Notevine public beta launch artwork with the Biology 101 notebook open on a tablet" width="100%">
 
 </div>
 
@@ -39,8 +37,8 @@ Links can open a page, a section or another notebook.
 <th width="50%">Infinite canvas</th>
 </tr>
 <tr>
-<td><img src="docs/images/pages-view.webp" alt="Biology 101 in Pages view, with the Plant vs animal cells page centered in a vertical stack"></td>
-<td><img src="docs/images/infinite-far-zoom.webp" alt="The same Biology 101 notes spread out side by side on the dotted infinite canvas"></td>
+<td><img src="docs/images/pages-view.webp" alt="The Light reactions page centered in Pages view, with the previous page above"></td>
+<td><img src="docs/images/infinite-far-zoom.webp" alt="The Photosynthesis notes and the next two pages side by side on the dotted infinite canvas"></td>
 </tr>
 </table>
 
@@ -112,7 +110,7 @@ Record audio in a notebook, or add an audio file. It appears on the page as a ca
 With **Link to notes** on, a recording stores when each stroke, text box and shape was written. Play the recording with Recall to replay those changes and highlight the linked writing in blue. Tap a linked line to play the audio from that moment.
 
 <p align="center">
-<img src="docs/images/audio.webp" alt="A recording playing with Recall, highlighting linked writing in blue on a Biology 101 page" width="100%">
+<img src="docs/images/audio.webp" alt="Week 3 lecture playing with Recall, highlighting part of Light splits water in blue" width="100%">
 </p>
 
 <table>
@@ -226,15 +224,6 @@ Notevine checks for a new version once a day. When one is out, a card shows what
 To check yourself, open **Settings, Help and about** and tap **Check now**. Notevine checks the file before Android's installer opens. Your notebooks and settings stay.
 
 Install over the old version. Do not uninstall first, because uninstalling deletes Notevine's private storage.
-
-### Coming from an alpha build
-
-Download beta 0.1.0 from [GitHub Releases](https://github.com/BBallBoyDaBoss/notevine-releases/releases/tag/v0.1.0). The beta installs alongside the alpha.
-
-- **If Android Files shows your notebook folder**, copy the folder first. In the beta, open **Settings ? Library and files ? Notebook storage** and choose the copy. The beta reads both `.noteful` and `.notevine` notebooks.
-- **If the notebooks are stored inside the alpha**, open each notebook there and choose **Export ? Notevine file**. Import those files in the beta.
-
-Keep the alpha installed until you have opened your notebooks in the beta.
 
 Turn off **Check once a day** under **Settings, Help and about** to stop the daily check. The app reads [releases.json](https://raw.githubusercontent.com/BBallBoyDaBoss/notevine-releases/main/releases.json) from this repository to find new versions.
 
