@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-30. Applies to Notevine for Android, alpha 0.9.5 and later.
 
-Notevine is a note-taking app. Your notebooks belong to you. The app has no account system, no ads, no analytics and no crash reporting service. The developer receives nothing from your tablet unless you send it yourself, for example in a bug report.
+Notevine is a note-taking app. Your notebooks belong to you. The app has no account system, no ads, no analytics and no crash reporting service. I receive nothing from your tablet unless you send it yourself, for example in a bug report.
 
 ## What stays on your tablet
 
