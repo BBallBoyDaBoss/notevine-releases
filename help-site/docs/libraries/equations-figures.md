@@ -22,7 +22,7 @@ Placed items stay editable text and lines. They are not pictures. If you cancel 
 
 The first tile in each category is the filled **Add** tile.
 
-![The Add equation tile at the start of a category, at callout 1.](../help-img/add-tile.webp)
+![The Equation database with the Add equation tile at the top left of the grid.](../help-img/equation-library-add.webp)
 
 **Add equation** opens the equation dialog. **Add symbol** imports an SVG, PNG or JPEG. It then asks for a name and a category. Pick a category or make a new one.
 

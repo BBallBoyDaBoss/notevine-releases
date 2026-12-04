@@ -16,6 +16,8 @@ A document layer groups bookmarked pages. In infinite canvas view, it moves with
 
 A new notebook has an outlined All pages group and one base ink layer. On the Document layers tab, tap the plus to open the Pages panel and bookmark a page to start a layer.
 
+![The Cell document layer beside a close-up of the layer toolbar, with tabs for document and ink layers.](../help-img/document-layer-and-toolbar.webp)
+
 ## Ink layers
 
 Ink layers hold writing across the notebook, with higher layers covering lower ones.
@@ -66,7 +68,7 @@ On the Document layers tab, tap the plus to open the Pages panel beside the laye
 
 ## Arrange as clusters
 
-![Biology 101 arranged as clusters.](../help-img/canvas-clusters.webp)
+![Biology 101 zoomed out on the infinite canvas, with pages arranged in six named clusters.](../help-img/canvas-cluster-layout.webp)
 
 In infinite canvas view, Notevine asks once per notebook whether to arrange document layers as clusters. You can also open Canvas and arrange from the notebook menu.
 

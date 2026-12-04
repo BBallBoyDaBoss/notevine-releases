@@ -14,7 +14,7 @@ Browse categorized brushes from the existing pen settings and keep your own pres
 
 Tap the selected Pen, Highlighter or creative brush again. A selected thickness preset opens the quick size popup instead.
 
-![Brush library categories and settings for the selected brush.](../help-img/brush-library.webp)
+![Brush library categories and settings for the selected brush.](../help-img/brush-library-wide.webp)
 
 The library opens next to the main toolbar. Use Search brushes to filter the current category. On narrow windows, use the category menu and the Brushes back button.
 

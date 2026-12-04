@@ -17,7 +17,7 @@ Pages view shows each page as a sheet of paper. Use it for notes you print, expo
 1. Open a notebook in Pages.
 2. Scroll up and down. You can also scroll left to right if you choose horizontal layout in Settings.
 3. Turn on two pages to see two sheets side by side.
-![Pages view zoomed out, with two sheets side by side.](../help-img/pages-view.webp)
+![Photosynthesis and Light reactions stacked vertically in Pages view.](../help-img/pages-vertical-stack.webp)
 
 ## Infinite canvas view
 
@@ -26,8 +26,6 @@ Infinite canvas view puts every page on one large surface. Use it for brainstorm
 1. Choose Open in Infinite Canvas for the notebook.
 2. Move around the surface and zoom in or out.
 3. Pages and sections stay where you placed them on the canvas.
-
-![Biology 101 on the infinite canvas, with section labels such as Photosynthesis over their pages.](../help-img/infinite-clusters.webp)
 
 The page count next to the zoom level counts pages on screen. A page counts only when a good part of it is visible.
 ![Two sample pages on the infinite canvas.](../help-img/canvas-view.webp)
@@ -47,7 +45,7 @@ Tap the zoom level to fit your content. In Pages view, it fits the page. Fit wid
 
 When you zoom far out, Notevine draws each area from a saved picture instead of every stroke. Zooming and panning stay smooth.
 
-![The infinite canvas zoomed far out, with several small pages in one view.](../help-img/infinite-far-zoom.webp)
+![The entire Biology 101 notebook zoomed out on the infinite canvas, with six page clusters around the notebook title.](../help-img/infinite-canvas-notebook-overview.webp)
 
 Pages can look soft after a big change or a fast zoom. They sharpen when new pictures are ready.
 

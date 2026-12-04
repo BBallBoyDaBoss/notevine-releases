@@ -22,6 +22,8 @@ When you stop, tap **Insert**. The recording card goes where you last wrote, or 
 
 Play the recording card. As it plays, the items written at that moment show in blue, and new strokes trace in as they were written.
 
+![Week 3 lecture playing with Recall, with part of the line Light splits water highlighted in blue.](../help-img/audio-recall.webp)
+
 - The view pans, zooms, turns and changes page as it did while you recorded. A pan or zoom of your own pauses this until you press play again.
 - While the recording is loaded with Replay writing on, tap linked writing with a finger to jump to that moment. With the pen, use the Select or Video tool.
 - In the audio library, turn off **Replay writing** to hear the recording only. The library remembers this setting.
