@@ -30,9 +30,9 @@ Each of these is optional, except the daily update check, which you can turn off
 - Delete a notebook, then empty the Bin, to remove it from the tablet. Deleted recordings are removed with their notebook.
 - Uninstalling Notevine removes its private storage. Copies in a folder you chose stay there.
 
-## Children
+## Data Collection
 
-Notevine does not knowingly collect information from anyone, including children.
+Notevine does not knowingly collect information from anyone.
 
 ## Changes and contact
 
