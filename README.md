@@ -60,9 +60,9 @@ The brush library has pens, pencils, markers, paint and calligraphy brushes, sor
 <tr>
 <td colspan="2" valign="top">
 
-### Sections and layers
+### Document and Ink Layers
 
-A section is a named group of pages on the canvas. Layers keep parts of your writing apart. You can hide, lock, fade or reorder a layer, and move a lasso selection to a layer of its own.
+A document layer is a named group of pages on the canvas. Ink layers keep parts of your writing apart. You can hide, lock, fade or reorder a layer, and move a lasso selection to a layer of its own. Document and ink layers are accessible on the layer toolbar.
 
 <p align="center">
 <img src="docs/images/infinite-sections.webp" alt="The Cell layer on the infinite canvas, containing three Biology 101 pages" width="80%">
@@ -81,7 +81,7 @@ A section is a named group of pages on the canvas. Layers keep parts of your wri
 
 ### Clusters
 
-Clusters lays a notebook out on the infinite canvas by section. Each section becomes a row of pages, with the first section in the middle and the others around it. Run it from **Canvas and arrange** in the notebook menu.
+Clusters lays a notebook out on the infinite canvas by document layer. Each layer becomes a row of pages, with the first layer in the middle and the others around it. Run it from **Canvas and arrange** in the notebook menu.
 
 </td>
 </tr>
@@ -237,15 +237,17 @@ Turn off **Check once a day** under **Settings, Help and about** to stop the dai
 - A 64-bit ARM tablet.
 - A stylus for the best experience. Finger input is available too.
 
-## Questions
+## Frequently Asked Questions
 
 **Is it free?** Yes. During public beta the app will remain free, with no ads or account requirements. Notevine will move to a OTP pricing model once it moves out of public beta.
 
-**Will my notes survive an update?** Yes. Notes stay after updates and even after app deletion. 
-
 **Is it Open Source?** No, Notevine is not currently open source. I do intend on open sourcing the core once it moves out of public beta. 
 
+**Will my notes survive an update?** Yes. Notes stay after updates and even after app deletion. 
+
 ## Future plans
+
+UI Presets - A new preset for a simpler UI. Only shows the basics
 
 Drive Sync - Drive sync is currently working in alpha but is not currently in beta builds. It is currently read only. I am still polishing the implementation and also working on allowing write access as well. It will most likely release in beta 1.1
 

@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-30. Applies to Notevine for Android, alpha 0.9.5 and later.
 
-Notevine is a note-taking app. Your notebooks belong to you. The app has no account system, no ads, no analytics and no crash reporting service. The developer receives nothing from your tablet unless you send it yourself, for example in a bug report.
+Notevine is a note-taking app. Your notebooks belong to you. The app has no account system, no ads, no analytics and no crash reporting service. I receive nothing from your tablet unless you send it yourself, for example in a bug report.
 
 ## What stays on your tablet
 
@@ -30,9 +30,9 @@ Each of these is optional, except the daily update check, which you can turn off
 - Delete a notebook, then empty the Bin, to remove it from the tablet. Deleted recordings are removed with their notebook.
 - Uninstalling Notevine removes its private storage. Copies in a folder you chose stay there.
 
-## Children
+## Data Collection
 
-Notevine does not knowingly collect information from anyone, including children.
+Notevine does not knowingly collect information from anyone.
 
 ## Changes and contact
 
