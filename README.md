@@ -21,29 +21,30 @@
 
 <br>
 
-<img src="docs/images/hero.webp" alt="Four handwritten notebook pages: photosynthesis notes, a labelled cell diagram, a lab table and a rate graph" width="100%">
+<img src="docs/images/hero.webp" alt="Notevine open to Biology 101, with handwritten photosynthesis notes and diagrams across the canvas" width="100%">
 
 </div>
 
 ## Notebooks
 
-<table>
-<tr>
-<td width="42%" valign="top">
-
 ### Pages and infinite canvas
 
-Each notebook has two views. Pages view shows one page at a time. Infinite view lays every page out on one canvas that you can zoom and pan, with room to write around the pages. Both views show the same notes, and you can switch at any time.
+Pages view puts your notebook in reading order. Infinite canvas lets you zoom and pan across the same pages, with room to write around them. Switch views at any time.
 
 Links can open a page, a section or another notebook.
 
-</td>
-<td width="58%">
-
-<img src="docs/images/infinite-far-zoom.webp" alt="Two pages in a section named Lectures on the infinite canvas">
-
-</td>
+<table>
+<tr>
+<th width="50%">Pages view</th>
+<th width="50%">Infinite canvas</th>
 </tr>
+<tr>
+<td><img src="docs/images/pages-view.webp" alt="Biology 101 in Pages view, with the Plant vs animal cells page centered in a vertical stack"></td>
+<td><img src="docs/images/infinite-far-zoom.webp" alt="The same Biology 101 notes spread out side by side on the dotted infinite canvas"></td>
+</tr>
+</table>
+
+<table>
 <tr>
 <td width="58%">
 
