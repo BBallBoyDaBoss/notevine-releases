@@ -66,8 +66,8 @@ The brush library has pens, pencils, markers, paint and calligraphy brushes, sor
 A section is a named group of pages on the canvas. Layers keep parts of your writing apart. You can hide, lock, fade or reorder a layer, and move a lasso selection to a layer of its own.
 
 <p align="center">
-<img src="docs/images/infinite-sections.webp" alt="The Cell layer on the infinite canvas, containing three Biology 101 pages" width="77%">
-<img src="docs/images/layer-toolbar.webp" alt="Layer toolbar with document layer cards and tabs for document and ink layers" width="11%">
+<img src="docs/images/infinite-sections.webp" alt="The Cell layer on the infinite canvas, containing three Biology 101 pages" width="80%">
+<img src="docs/images/layer-toolbar.webp" alt="Layer toolbar with document layer cards and tabs for document and ink layers" width="7%">
 </p>
 
 </td>
