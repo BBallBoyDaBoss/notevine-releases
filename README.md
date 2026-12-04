@@ -37,8 +37,8 @@ Links can open a page, a section or another notebook.
 <th width="50%">Infinite canvas</th>
 </tr>
 <tr>
-<td><img src="docs/images/pages-view.webp" alt="Photosynthesis and Light reactions stacked vertically in Pages view"></td>
-<td><img src="docs/images/infinite-far-zoom.webp" alt="The entire Biology 101 notebook in Infinite Canvas view, with six page clusters around the notebook title"></td>
+<td><img src="docs/images/pages-vertical-stack.webp" alt="Photosynthesis and Light reactions stacked vertically in Pages view"></td>
+<td><img src="docs/images/infinite-canvas-notebook-overview.webp" alt="The entire Biology 101 notebook in Infinite Canvas view, with six page clusters around the notebook title"></td>
 </tr>
 </table>
 
