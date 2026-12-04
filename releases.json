@@ -3,32 +3,10 @@
   "releasesPage": "https://github.com/notevine/notevine-releases/releases",
   "releases": [
     {
-      "versionCode": 370,
-      "versionName": "beta 0.1.0 rev 9",
-      "date": "2026-12-04",
-      "title": "Notevine has a new GitHub home",
-      "improved": [
-        "Update checks, support links, and feedback forms use the new Notevine GitHub organization.",
-        "Help has refreshed screenshots for notebook views, layers, brushes, Audio Recall, and more."
-      ],
-      "packageName": "app.notevine",
-      "minSdk": 31,
-      "notesUrl": "https://github.com/notevine/notevine-releases/releases/tag/v0.1.0-rev9",
-      "apk": {
-        "url": "https://github.com/notevine/notevine-releases/releases/download/v0.1.0-rev9/Notevine-0.1.0-rev9.apk",
-        "sha256": "9016c552356e5a10fd97e81574b07b2e84335a4de06d8a54d593a0dfd551e13d",
-        "size": 26423765,
-        "abis": [
-          "arm64-v8a"
-        ]
-      }
-    },
-    {
-      "versionCode": 369,
+      "versionCode": 371,
       "versionName": "beta 0.1.0",
       "date": "2026-12-04",
       "title": "Welcome to the public beta",
-      "packageName": "app.notevine",
       "public": true,
       "new": [
         "Read a notebook as pages, or spread every page out on an infinite canvas. Switch at any time.",
@@ -38,12 +16,17 @@
         "Use the calculator, equation library, Canvas LMS and AI sidebar beside your notes.",
         "Open Help for picture guides and short tours you can try in a sample notebook."
       ],
+      "improved": [
+        "Update checks, support links, and feedback forms use the Notevine GitHub organization.",
+        "Help has refreshed screenshots for notebook views, layers, brushes, Audio Recall, and more."
+      ],
+      "packageName": "app.notevine",
       "minSdk": 31,
       "notesUrl": "https://github.com/notevine/notevine-releases/releases/tag/v0.1.0",
       "apk": {
         "url": "https://github.com/notevine/notevine-releases/releases/download/v0.1.0/Notevine-beta-0.1.0.apk",
-        "sha256": "ac500cf8041a38af696e51cc1f322294617c23d6197a1882520dbf638bbdb17f",
-        "size": 25915018,
+        "sha256": "e2bf4159dcdd52d866e044a2af093aa9fc96f321e2fc458b870b73a4e96c80bf",
+        "size": 25968515,
         "abis": [
           "arm64-v8a"
         ]
