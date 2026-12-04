@@ -59,23 +59,23 @@ The brush library has pens, pencils, markers, paint and calligraphy brushes, sor
 </td>
 </tr>
 <tr>
-<td width="42%" valign="top">
+<td colspan="2" valign="top">
 
 ### Sections and layers
 
 A section is a named group of pages on the canvas. Layers keep parts of your writing apart. You can hide, lock, fade or reorder a layer, and move a lasso selection to a layer of its own.
 
-</td>
-<td width="58%">
-
-<img src="docs/images/infinite-sections.webp" alt="Canvas with sections named Lectures and Labs, each holding pages">
+<p align="center">
+<img src="docs/images/infinite-sections.webp" alt="The Cell layer on the infinite canvas, containing three Biology 101 pages" width="77%">
+<img src="docs/images/layer-toolbar.webp" alt="Layer toolbar with document layer cards and tabs for document and ink layers" width="11%">
+</p>
 
 </td>
 </tr>
 <tr>
 <td width="58%">
 
-<img src="docs/images/infinite-clusters.webp" alt="Biology 101 on the infinite canvas, with pages grouped into clusters named Genetics, Labs, Evolution and Ecosystems">
+<img src="docs/images/infinite-clusters.webp" alt="The full Biology 101 notebook zoomed out on the infinite canvas, with six named clusters arranged around the notebook title">
 
 </td>
 <td width="42%" valign="top">
@@ -104,23 +104,17 @@ The home screen shows your folders and notebooks, with Recent, Favorites and Bin
 
 ## Audio and video
 
-<table>
-<tr>
-<td width="42%" valign="top">
-
 ### Audio recording with linked notes
 
 Record audio in a notebook, or add an audio file. It appears on the page as a card with a play button and a waveform. Recordings are also saved to the audio library, so you can add them to other notebooks.
 
-With **Link to notes** on, a recording stores when each stroke, text box and shape was written. During playback the writing appears in the order it was made. Tap a linked line to play the audio from that moment.
+With **Link to notes** on, a recording stores when each stroke, text box and shape was written. Play the recording with Recall to replay those changes and highlight the linked writing in blue. Tap a linked line to play the audio from that moment.
 
-</td>
-<td width="58%">
+<p align="center">
+<img src="docs/images/audio.webp" alt="A recording playing with Recall, highlighting linked writing in blue on a Biology 101 page" width="100%">
+</p>
 
-<img src="docs/images/audio.webp" alt="An audio card named Photosynthesis lecture playing beside a handwritten Photosynthesis page on the infinite canvas">
-
-</td>
-</tr>
+<table>
 <tr>
 <td width="58%">
 
@@ -234,7 +228,12 @@ Install over the old version. Do not uninstall first, because uninstalling delet
 
 ### Coming from an alpha build
 
-The beta is a new app, so it installs next to the alpha instead of replacing it. To bring your notebooks over, open each one in the alpha and choose **Export, Notevine file**. Then import those files in the beta. Once everything is in the beta, you can uninstall the alpha.
+Download beta 0.1.0 from [GitHub Releases](https://github.com/BBallBoyDaBoss/notevine-releases/releases/tag/v0.1.0). The beta installs alongside the alpha.
+
+- **If Android Files shows your notebook folder**, copy the folder first. In the beta, open **Settings ? Library and files ? Notebook storage** and choose the copy. The beta reads both `.noteful` and `.notevine` notebooks.
+- **If the notebooks are stored inside the alpha**, open each notebook there and choose **Export ? Notevine file**. Import those files in the beta.
+
+Keep the alpha installed until you have opened your notebooks in the beta.
 
 Turn off **Check once a day** under **Settings, Help and about** to stop the daily check. The app reads [releases.json](https://raw.githubusercontent.com/BBallBoyDaBoss/notevine-releases/main/releases.json) from this repository to find new versions.
 

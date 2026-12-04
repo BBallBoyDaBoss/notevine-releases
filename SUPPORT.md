@@ -23,20 +23,20 @@ Notevine checks for new versions once a day. When one is out, the update card sh
 - The first time, Android asks you to allow Notevine to install apps.
 - Updating keeps all your notebooks and settings.
 
-You can also install a newer `.apk` from the releases page over the old one. Never uninstall first: uninstalling deletes Notevine's private storage.
+You can install newer public beta builds over your current public beta. For alpha 0.9.5 and earlier, the public beta installs alongside the alpha. Follow the [alpha migration steps](README.md#coming-from-an-alpha-build) and keep the alpha installed until you have checked your notebooks in the beta. Uninstalling deletes the app's private storage.
 
 ## Back up your notes
 
 Use at least one of these.
 
-- **A folder on the tablet.** In **Settings, Library and files, Notebook storage**, choose a folder. Notevine saves a `.noteful` copy of each notebook there after you edit it. Copy that folder to a computer or a USB drive from time to time.
-- **Export.** From a notebook's menu, export it as a Notevine file (`.noteful`, complete and editable) or as a PDF (for sharing).
+- **A folder on the tablet.** In **Settings, Library and files, Notebook storage**, choose a folder. Notevine saves a `.notevine` copy of each notebook there after you edit it. Copy that folder to a computer or a USB drive from time to time.
+- **Export.** From a notebook's menu, export it as a Notevine file (`.notevine`, complete and editable) or as a PDF (for sharing).
 
 ## Move to a new tablet
 
 1. On the old tablet, make sure your folder copy is up to date.
 2. Install Notevine on the new tablet.
-3. Copy your `.noteful` files to the new tablet and open them with **Import**.
+3. Copy your `.notevine` or `.noteful` files to the new tablet and open them with **Import**.
 
 ## Coming from another app
 
