@@ -2,7 +2,6 @@
 
 ## Beta 0.1.0
 
-
 This is the first public beta of Notevine, a handwriting app for Android tablets. Your notebooks stay on your tablet, and you don't need an account.
 
 ### Writing
