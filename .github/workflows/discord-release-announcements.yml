@@ -1,0 +1,57 @@
+name: Announce Notevine releases
+
+on:
+  release:
+    types: [published]
+
+permissions: {}
+
+jobs:
+  announce:
+    if: ${{ github.repository == 'notevine/notevine-releases' && !github.event.repository.private && !github.event.release.draft }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Post the public release link to Discord
+        env:
+          DISCORD_RELEASE_WEBHOOK_URL: ${{ secrets.DISCORD_RELEASE_WEBHOOK_URL }}
+        shell: python
+        run: |
+          import json
+          import os
+          from urllib.error import HTTPError, URLError
+          from urllib.request import Request, urlopen
+
+          webhook = os.environ.get("DISCORD_RELEASE_WEBHOOK_URL")
+          if not webhook:
+              raise SystemExit("Set the DISCORD_RELEASE_WEBHOOK_URL repository secret.")
+
+          with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as event_file:
+              release = json.load(event_file)["release"]
+
+          release_url = release["html_url"]
+          if not release_url.startswith("https://github.com/notevine/notevine-releases/releases/tag/"):
+              raise SystemExit("Expected a release URL from notevine/notevine-releases.")
+
+          payload = {
+              "embeds": [{
+                  "title": "Notevine beta release" if release["prerelease"] else "Notevine release",
+                  "url": release_url,
+                  "description": "Version " + release["tag_name"][:128],
+                  "color": 0x0166FE,
+              }],
+              "allowed_mentions": {"parse": []},
+          }
+          request = Request(
+              webhook + "?wait=true",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json"},
+              method="POST",
+          )
+          try:
+              with urlopen(request, timeout=20):
+                  pass
+          except HTTPError as error:
+              raise SystemExit(f"Discord returned HTTP {error.code}.") from None
+          except (URLError, OSError):
+              raise SystemExit("Could not reach Discord.") from None
