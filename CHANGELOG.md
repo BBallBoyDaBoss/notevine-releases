@@ -1,9 +1,5 @@
 # Changelog
 
-## Beta 0.1.1
-
-This build only changes the version number, to check that updates install.
-
 ## Beta 0.1.0
 
 
