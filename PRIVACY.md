@@ -1,8 +1,8 @@
 # Privacy policy
 
-Last updated: 2026-11-30. Applies to Notevine for Android, alpha 0.9.5 and later.
+Last updated: 2026-12-05. Applies to Notevine for Android, alpha 0.9.5 and later.
 
-Notevine is a note-taking app. Your notebooks belong to you. The app has no account system, no ads, no analytics and no crash reporting service. I receive nothing from your tablet unless you send it yourself, for example in a bug report.
+Notevine is a note-taking app. Your notebooks belong to you. The app has no account system, no ads and no crash reporting service. I receive nothing from your tablet unless you send it yourself, for example in a bug report, or you turn on Share usage summary.
 
 ## What stays on your tablet
 
@@ -23,7 +23,24 @@ Each of these is optional, except the daily update check, which you can turn off
 | Web videos | When you add or play a YouTube, Vimeo, Dailymotion, Loom, Streamable or TED video, the tablet loads it from that service. YouTube videos use the privacy-enhanced youtube-nocookie.com player. |
 | Document scanner | Scanning uses Google Play services on the tablet. |
 | Update check | Once a day, Notevine reads a small public file from GitHub to see if a newer version exists. GitHub receives your IP address and the app version, as with any web request. You can turn this off in Settings, Help and about. Updates download from GitHub only when you tap Download. |
+| Share usage summary | Off until you turn it on. Notevine sends your tablet's model, processor, memory and screen resolution once, then a weekly list of the features and file formats you used. See Share usage summary below. |
 | Bug reports and feedback | These open a form on GitHub in your browser. The link carries the app version, the Android version and the tablet model, so GitHub receives them when the form opens, before you submit anything. You can edit or remove them in the form. Reports on GitHub are public, so do not include private information. |
+
+## Share usage summary
+
+This option is off until you turn it on. Notevine asks once, during setup or after the update that adds it. You can change your choice at any time in Settings, Help and about.
+
+When it is on, Notevine sends:
+
+- Once: your tablet's manufacturer, model, processor, memory and screen resolution.
+- After each week in which you opened a notebook: which features and file formats you used at least once that week. The list uses fixed names such as PDF or Infinite Canvas, with no counts or times.
+- A random receipt number with each report, so a retry is not counted twice.
+
+Notevine never sends your notes or notebook contents, filenames, file paths, links, school or assistant details, account IDs, serial numbers or advertising IDs. It does not create an install ID. What is shared, in the same place in Settings, shows your tablet details and this week's summary before anything is sent.
+
+Reports are sent only while Notevine is open and online, never in the background. They go to a server I run on Cloudflare Workers with a Cloudflare D1 database. The server adds each report to weekly totals and does not keep the report itself or your IP address. It keeps receipt numbers for 400 days and weekly totals for 26 weeks. Cloudflare, as the host, sees connection details such as your IP address when a report arrives.
+
+When you turn it off, Notevine deletes reports it has not sent and stops recording. A report already being sent at that moment can still arrive. Notevine keeps one random receipt number so your tablet is not counted twice if you turn it on again. Totals already received are pooled with other reports and cannot be separated by person.
 
 ## Your control
 
@@ -32,7 +49,7 @@ Each of these is optional, except the daily update check, which you can turn off
 
 ## Data Collection
 
-Notevine does not knowingly collect information from anyone.
+Apart from Share usage summary, which you turn on yourself, Notevine does not collect information from anyone.
 
 ## Changes and contact
 

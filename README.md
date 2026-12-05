@@ -11,6 +11,8 @@
 <sub>Android 12 or newer, 64-bit ARM tablet, about 26 MB</sub>
 <br>
 <a href="https://notevine.github.io/notevine-releases/">Help guide</a> &nbsp;&nbsp; <a href="https://github.com/notevine/notevine-releases/issues/new/choose">Report a bug or send an idea</a>
+<br>
+<sub>Get an email for new builds: <b>Watch</b> → <b>Custom</b> → <b>Releases</b> at the top of this page.</sub>
 
 [![Latest release](https://img.shields.io/github/v/release/notevine/notevine-releases?include_prereleases&label=latest&color=0166FE)](https://github.com/notevine/notevine-releases/releases)
 ![Android 12+](https://img.shields.io/badge/Android-12%2B-0166FE)

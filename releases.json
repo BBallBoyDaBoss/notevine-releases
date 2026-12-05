@@ -3,7 +3,7 @@
   "releasesPage": "https://github.com/notevine/notevine-releases/releases",
   "releases": [
     {
-      "versionCode": 371,
+      "versionCode": 374,
       "versionName": "beta 0.1.0",
       "date": "2026-12-04",
       "title": "Welcome to the public beta",
@@ -25,8 +25,8 @@
       "notesUrl": "https://github.com/notevine/notevine-releases/releases/tag/v0.1.0",
       "apk": {
         "url": "https://github.com/notevine/notevine-releases/releases/download/v0.1.0/Notevine-beta-0.1.0.apk",
-        "sha256": "e2bf4159dcdd52d866e044a2af093aa9fc96f321e2fc458b870b73a4e96c80bf",
-        "size": 25968515,
+        "sha256": "bbc60da09ea5817614d117238ea72c346b19dcae192a91b7b7d93d7bdf1617ce",
+        "size": 25993179,
         "abis": [
           "arm64-v8a"
         ]
